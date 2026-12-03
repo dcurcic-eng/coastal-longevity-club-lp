@@ -388,6 +388,18 @@ body {
 .field :is(input, textarea):user-invalid { box-shadow: inset 0 0 0 1.5px oklch(55% 0.17 25); }
 .field-error { display: none; font-size: calc(var(--u) * 13); color: oklch(50% 0.17 25); }
 .field:has(:user-invalid) .field-error { display: block; }
+.form-error:not(:empty) { display: block; }
+.consent { display: flex; align-items: flex-start; gap: calc(var(--u) * 8); }
+.consent input {
+  flex: none;
+  inline-size: calc(var(--u) * 13);
+  block-size: calc(var(--u) * 13);
+  margin: calc(var(--u) * 2) 0 0;
+  accent-color: var(--coastal);
+  cursor: pointer;
+}
+.consent label { font-size: calc(var(--u) * 11); line-height: 1.45; color: var(--slate); cursor: pointer; }
+.consent input:user-invalid { outline: 1.5px solid oklch(55% 0.17 25); outline-offset: 1px; }
 .form-success {
   display: none;
   flex-direction: column;
@@ -1282,7 +1294,12 @@ body {
           <input id="h-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
           <span class="field-error">Please add a valid email address.</span>
         </div>
-        <button class="btn btn-navy btn-tall btn-block" type="submit">Book a Consultation <svg class="i s16" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        <div class="consent">
+          <input id="h-consent" name="consent" type="checkbox" required>
+          <label for="h-consent">By submitting this form, you agree to receive marketing text messages, alerts, and notifications from Coastal Longevity Club. Message frequency may vary. Rates may be applied. You can opt out at any time by replying STOP.</label>
+        </div>
+        <p class="field-error form-error" role="alert" aria-live="polite"></p>
+      <button class="btn btn-navy btn-tall btn-block" type="submit">Book a Consultation <svg class="i s16" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
       </div>
       <div class="form-success" role="status">
         <span class="check-badge"><svg class="i s24" aria-hidden="true"><use href="#i-check"/></svg></span>
@@ -1580,8 +1597,13 @@ body {
       </div>
       <div class="field">
         <label for="b-goals">What would you like to improve?</label>
-        <textarea id="b-goals" name="goals" placeholder="Energy, sleep, weight, hormones, skin or anything else on your mind"></textarea>
+        <textarea id="b-goals" name="message" placeholder="Energy, sleep, weight, hormones, skin or anything else on your mind"></textarea>
       </div>
+      <div class="consent">
+        <input id="b-consent" name="consent" type="checkbox" required>
+        <label for="b-consent">By submitting this form, you agree to receive marketing text messages, alerts, and notifications from Coastal Longevity Club. Message frequency may vary. Rates may be applied. You can opt out at any time by replying STOP.</label>
+      </div>
+      <p class="field-error form-error" role="alert" aria-live="polite"></p>
       <button class="btn btn-navy btn-tall btn-block" type="submit">Request My Consultation <svg class="i s16" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
       <p class="privacy"><svg class="i s14" aria-hidden="true"><use href="#i-lock"/></svg>Your information stays private and is only used to contact you about your care.</p>
     </div>
@@ -1713,12 +1735,77 @@ body {
     prefill(`I'd like to learn more about ${link.dataset.interest}.`);
   }));
 
-  /* Lead forms: native validation, inline thank-you state */
-  document.querySelectorAll("[data-lead-form]").forEach((form) => form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    form.classList.add("is-sent");
-    if (window.ScrollTrigger) ScrollTrigger.refresh();
-  }));
+  /* Lead forms: validate, post to the AEVA contacts API, inline thank-you state */
+  const LEAD_ENDPOINT = "https://api.aevadigital.com/api/v1/contacts/add_contact_from_form/";
+  const LEAD_ORG = "eca0bb03-b0a9-408f-ad90-2a6de672de97";
+  const LEAD_FORM_ID = "677";
+  const TRACKING = { gclid: "google", wbraid: "google", gbraid: "google", fbclid: "meta", ttclid: "tiktok" };
+
+  document.querySelectorAll("[data-lead-form]").forEach((form) => {
+    const submitBtn = form.querySelector('[type="submit"]');
+    const errEl = form.querySelector(".form-error");
+    const value = (name) => form.elements[name]?.value.trim() || "";
+    const showError = (msg) => { errEl.textContent = msg; };
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (submitBtn.disabled) return;
+      showError("");
+
+      const email = value("email");
+      if (!/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(email)) {
+        showError("Please enter a valid email address.");
+        return;
+      }
+
+      /* Accept formatted input like (555) 555-5555 or +1 555 555 5555 */
+      let phone = value("phone").replace(/\D/g, "");
+      if (phone.length === 11 && phone.startsWith("1")) phone = phone.slice(1);
+      if (!/^[0-9]{10}$/.test(phone)) {
+        showError("Please enter a 10-digit US phone number.");
+        return;
+      }
+
+      submitBtn.disabled = true;
+
+      const fd = new FormData();
+      fd.append("first_name", value("first_name"));
+      fd.append("last_name", value("last_name"));
+      fd.append("phone", `+1${phone}`);
+      fd.append("email", email);
+      fd.append("checkbox", form.elements.consent?.checked ? "on" : "");
+      fd.append("organization", LEAD_ORG);
+      fd.append("form", LEAD_FORM_ID);
+      fd.append("message", value("message")); /* hero form has no message field, sends "" */
+      fd.append("form_location", window.location.href);
+
+      const urlParams = new URLSearchParams(window.location.search);
+      let trackingParam = "";
+      let adSource = "other";
+      for (const [param, source] of Object.entries(TRACKING)) {
+        const val = urlParams.get(param);
+        if (val) { trackingParam = val; adSource = source; break; }
+      }
+      fd.append("tracking_param", trackingParam);
+      fd.append("ad_source", adSource);
+
+      try {
+        const res = await fetch(LEAD_ENDPOINT, { method: "POST", body: fd });
+        if (!res.ok) {
+          const txt = await res.text().catch(() => res.statusText);
+          throw new Error(txt || "Server error");
+        }
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: "form-success" });
+        form.classList.add("is-sent");
+        if (window.ScrollTrigger) ScrollTrigger.refresh();
+      } catch (err) {
+        console.error(err);
+        showError("Submission failed. Please try again.");
+        submitBtn.disabled = false;
+      }
+    });
+  });
 
   /* Close the mobile menu after picking a link */
   const mobileNav = document.getElementById("mobile-nav");
