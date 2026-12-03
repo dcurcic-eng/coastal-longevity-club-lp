@@ -1,0 +1,1884 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F8F5EF">
+<title>Coastal Longevity Club | Physician-led longevity care in St. Petersburg, FL</title>
+<meta name="description" content="Physician-led longevity care for adults who feel healthy, but not quite like themselves. Book a consultation with Dr. Deanne Kiba in St. Petersburg, FL.">
+<link rel="icon" type="image/png" sizes="64x64" href="images/web/favicon-64.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/web/favicon-32.png">
+<link rel="apple-touch-icon" href="images/web/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap">
+<link rel="preload" as="image" href="images/senior-couple-doing-exercises-wide-v1.jpg" fetchpriority="high" media="(min-width: 640px), (orientation: landscape)">
+<link rel="preload" as="image" href="images/web/hero-mobile.webp" type="image/webp" fetchpriority="high" media="(max-width: 639px) and (orientation: portrait)">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+:root {
+  interpolate-size: allow-keywords;
+  scrollbar-gutter: stable;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body { margin: 0; min-height: 100svh; }
+h1, h2, h3, h4 { text-wrap: balance; }
+img, svg, video { display: block; max-width: 100%; height: auto; }
+input, textarea, select { font-size: max(16px, 1rem); }
+button, a, [role="button"] { touch-action: manipulation; }
+button, [role="button"] { user-select: none; -webkit-user-select: none; }
+h1, h2, h3, p, ul, ol, figure, blockquote { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+
+/* ---------- Tokens ---------- */
+:root {
+  color-scheme: light;
+
+  --midnight: oklch(23.93% 0.0581 256.66);
+  --coastal: oklch(34.52% 0.0830 253.77);
+  --gold: oklch(73.59% 0.1012 83.63);
+  --sand: oklch(85.20% 0.0370 78.09);
+  --sea: oklch(74.09% 0.0605 185.05);
+  --ivory: oklch(97.08% 0.0086 84.57);
+  --slate: oklch(50.06% 0.0250 259.18);
+  --white: oklch(100% 0 none);
+
+  --ivory-90: color-mix(in oklch, var(--ivory) 90%, transparent);
+  --ivory-80: color-mix(in oklch, var(--ivory) 80%, transparent);
+  --ivory-70: color-mix(in oklch, var(--ivory) 70%, transparent);
+  --ivory-60: color-mix(in oklch, var(--ivory) 60%, transparent);
+  --ivory-25: color-mix(in oklch, var(--ivory) 25%, transparent);
+  --ivory-15: color-mix(in oklch, var(--ivory) 15%, transparent);
+  --ivory-4: color-mix(in oklch, var(--ivory) 4%, transparent);
+  --gold-50: color-mix(in oklch, var(--gold) 50%, transparent);
+  --gold-40: color-mix(in oklch, var(--gold) 40%, transparent);
+  --gold-30: color-mix(in oklch, var(--gold) 30%, transparent);
+  --gold-25: color-mix(in oklch, var(--gold) 25%, transparent);
+  --gold-20: color-mix(in oklch, var(--gold) 20%, transparent);
+  --gold-8: color-mix(in oklch, var(--gold) 8%, transparent);
+  --gold-hover: color-mix(in oklch, var(--gold), white 14%);
+  --coastal-hover: color-mix(in oklch, var(--coastal), white 10%);
+  --coastal-24: color-mix(in oklch, var(--coastal) 24%, transparent);
+  --midnight-12: color-mix(in oklch, var(--midnight) 12%, transparent);
+  --deep-gold: oklch(54.37% 0.0898 81.65);
+  --sea-deep: oklch(53.10% 0.0743 186.72);
+  --border: var(--midnight-12);
+  --sand-hover: color-mix(in oklch, var(--sand) 45%, transparent);
+  --shade: color-mix(in oklch, var(--midnight) 70%, transparent);
+
+  --display: "Cormorant Garamond", Georgia, serif;
+  --body: Inter, system-ui, sans-serif;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Design frame width and the widest screen the layout keeps scaling to */
+  --design: 1440;
+  --cap: 1920px;
+
+  /* calc(var(--u) * 1) = one design pixel. Exactly 1px when the page is 1440px wide. */
+  --u: calc(min(100cqi, var(--cap)) / var(--design));
+  --pad-x: max(calc(var(--u) * 120), (100% - calc(var(--u) * 1200)) / 2);
+  --pad-y: calc(var(--u) * 128);
+  --header-h: calc(var(--u) * 100);
+}
+
+/* Light scrollbar that matches the page */
+html {
+  scrollbar-color: color-mix(in oklch, var(--midnight) 28%, transparent) var(--ivory);
+  scroll-padding-block-start: clamp(72px, 100vw / 1440 * 100, 134px);
+  background: var(--ivory);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  background: var(--ivory);
+  color: var(--midnight);
+  font-family: var(--body);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.page { container: page / inline-size; }
+
+/* Navy focus ring on light sections, gold on the navy ones */
+:focus-visible {
+  outline: 2px solid var(--coastal);
+  outline-offset: 3px;
+}
+
+/* ---------- Icons ---------- */
+.i {
+  flex: none;
+  inline-size: calc(var(--u) * var(--s, 24));
+  block-size: calc(var(--u) * var(--s, 24));
+}
+.s14 { --s: 14; } .s34 { --s: 34; } .s16 { --s: 16; } .s18 { --s: 18; } .s20 { --s: 20; } .s22 { --s: 22; } .s24 { --s: 24; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--u) * 10);
+  block-size: calc(var(--u) * 48);
+  padding-inline: calc(var(--u) * 28);
+  border-radius: calc(var(--u) * 2);
+  font-size: calc(var(--u) * 15);
+  font-weight: 500;
+  letter-spacing: calc(var(--u) * 0.9);
+  white-space: nowrap;
+  transition: background-color 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out), color 0.2s var(--ease-out);
+}
+.btn:active { scale: 0.97; }
+@media (prefers-reduced-motion: no-preference) {
+  .btn { transition: background-color 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out), scale 160ms var(--ease-out); }
+}
+.btn-gold { background: var(--gold); color: var(--midnight); }
+.btn-line { box-shadow: inset 0 0 0 1px var(--coastal); color: var(--midnight); }
+.btn-navy { background: var(--coastal); color: var(--ivory); }
+.btn-tall { block-size: calc(var(--u) * 52); }
+.btn-block { inline-size: 100%; }
+
+@media (hover: hover) and (pointer: fine) {
+  .btn-gold:hover { background: var(--gold-hover); }
+  .btn-line:hover { background: var(--sand-hover); }
+  .btn-navy:hover { background: var(--coastal-hover); }
+  .arrow-link:hover .i { translate: calc(var(--u) * 4) 0; }
+  .arrow-link:hover span { color: var(--deep-gold); }
+}
+
+.arrow-link {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--u) * 8);
+  font-size: calc(var(--u) * 15);
+  font-weight: 500;
+  color: var(--midnight);
+}
+.arrow-link .i { color: var(--gold); }
+.arrow-link span { transition: color 0.2s var(--ease-out); }
+@media (prefers-reduced-motion: no-preference) {
+  .arrow-link .i { transition: translate 0.25s var(--ease-out); }
+}
+
+/* ---------- Shared type ---------- */
+.title { font-family: var(--display); font-weight: 500; color: var(--midnight); }
+.title > span { display: block; }
+.title > .accent { color: var(--deep-gold); font-style: italic; font-weight: 400; }
+.lead { font-size: calc(var(--u) * 19); font-weight: 300; line-height: 1.6; color: var(--slate); }
+
+.section {
+  padding-block: var(--pad-y);
+  padding-inline: var(--pad-x);
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 40;
+  block-size: var(--header-h);
+  padding-inline: var(--pad-x);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--ivory);
+  box-shadow: inset 0 -1px 0 var(--gold-25);
+  transition: box-shadow 0.3s var(--ease-out);
+}
+.site-header.is-scrolled { box-shadow: inset 0 -1px 0 var(--gold-25), 0 calc(var(--u) * 8) calc(var(--u) * 24) color-mix(in oklch, var(--midnight) 10%, transparent); }
+.brand img { inline-size: calc(var(--u) * 77); block-size: calc(var(--u) * 60); object-fit: contain; }
+.nav { display: flex; align-items: center; gap: calc(var(--u) * 40); }
+.nav a, .header-phone { font-size: calc(var(--u) * 15); font-weight: 500; color: var(--midnight); transition: color 0.2s var(--ease-out); }
+.header-actions { display: flex; align-items: center; gap: calc(var(--u) * 28); }
+.header-phone { display: inline-flex; align-items: center; gap: calc(var(--u) * 8); }
+.header-phone .i { color: var(--gold); }
+.menu-btn { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .nav a:hover, .header-phone:hover, .contact-row a:hover { color: var(--deep-gold); }
+  .footer-col a:hover { color: var(--gold); }
+}
+
+.mobile-nav {
+  inset: 0 0 auto;
+  inline-size: 100%;
+  max-inline-size: none;
+  margin: 0;
+  border: 0;
+  padding: 88px clamp(20px, 6vw, 48px) 32px;
+  background: var(--ivory);
+  color: var(--midnight);
+  box-shadow: inset 0 -1px 0 var(--gold-25), 0 24px 48px color-mix(in oklch, var(--midnight) 18%, transparent);
+  opacity: 0;
+  transition: opacity 0.25s var(--ease-out), translate 0.25s var(--ease-out), display 0.25s allow-discrete, overlay 0.25s allow-discrete;
+}
+.mobile-nav:popover-open { opacity: 1; }
+@starting-style { .mobile-nav:popover-open { opacity: 0; } }
+@media (prefers-reduced-motion: no-preference) {
+  .mobile-nav { translate: 0 -0.5rem; }
+  .mobile-nav:popover-open { translate: 0 0; }
+  @starting-style { .mobile-nav:popover-open { translate: 0 -0.5rem; } }
+}
+.mobile-nav ul { display: grid; gap: 4px; }
+.mobile-nav a:not(.btn) {
+  display: block;
+  padding-block: 14px;
+  font-family: var(--display);
+  font-size: 30px;
+  font-weight: 500;
+  color: var(--midnight);
+  box-shadow: inset 0 -1px 0 var(--border);
+}
+.mobile-nav .btn { margin-block-start: 24px; inline-size: 100%; font-size: 15px; block-size: 52px; }
+.mobile-nav .close {
+  position: absolute;
+  inset-block-start: 16px;
+  inset-inline-end: clamp(12px, 6vw, 40px);
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  color: var(--midnight);
+}
+.mobile-nav .close .i, .menu-btn .i { --u: 1px; }
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  margin-block-start: calc(var(--header-h) * -1);
+  /* Always exactly one screen tall, header included */
+  block-size: 100vh;
+  block-size: 100svh;
+  display: flex;
+  overflow: clip;
+  isolation: isolate;
+  /* Hero content scale: the page scale, shrunk when the screen is too short to fit it */
+  --hu: max(min(calc(min(100cqi, var(--cap)) / var(--design)), (100svh - var(--header-h)) / 790), 0.62px);
+}
+.hero-media { position: absolute; inset: 0; z-index: -1; }
+.hero-media picture { display: contents; }
+.hero-media img { inline-size: 100%; block-size: 100%; max-width: none; object-fit: cover; }
+.hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, color-mix(in oklch, var(--ivory) 0%, transparent) 70%, color-mix(in oklch, var(--ivory) 70%, transparent) 100%),
+    linear-gradient(90deg,
+      color-mix(in oklch, var(--ivory) 80%, transparent) calc(50% - calc(var(--u) * 720)),
+      color-mix(in oklch, var(--ivory) 60%, transparent) calc(50% - calc(var(--u) * 115.2)),
+      color-mix(in oklch, var(--ivory) 10%, transparent) calc(50% + calc(var(--u) * 172.8)),
+      color-mix(in oklch, var(--ivory) 20%, transparent) calc(50% + calc(var(--u) * 720)));
+}
+.hero-inner {
+  position: relative;
+  inline-size: calc(var(--u) * 1440);
+  margin-inline: auto;
+  padding: var(--header-h) calc(var(--u) * 120) calc(var(--hu) * 40);
+  display: flex;
+  flex-direction: column;
+}
+.hero-row { display: flex; justify-content: space-between; align-items: flex-start; }
+.hero-row .hero-panel { margin-block-start: calc(var(--u) * 40); }
+.hero-gap { flex: 70 1 0; min-block-size: calc(var(--hu) * 16); }
+.hero-gap-mid { flex-grow: 44; }
+.hero .pill { align-self: flex-start; margin-block-end: calc(var(--hu) * 28); }
+
+
+.hero-panel {
+  inline-size: calc(var(--u) * 600);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 32);
+}
+.eyebrow { font-size: calc(var(--u) * 16); color: var(--sea-deep); }
+.hero h1 { font-size: calc(var(--u) * 80); line-height: 1.02; letter-spacing: calc(var(--u) * -0.8); }
+.hero .lead { inline-size: calc(var(--u) * 500); }
+.hero-buttons { display: flex; gap: calc(var(--u) * 16); }
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--u) * 12);
+  block-size: calc(var(--u) * 56);
+  padding-inline: calc(var(--u) * 28);
+  border-radius: calc(var(--u) * 28);
+  background: var(--coastal);
+  box-shadow: inset 0 0 0 1px var(--gold-50), 0 calc(var(--u) * 8) calc(var(--u) * 24) color-mix(in oklch, var(--midnight) 20%, transparent);
+  font-size: calc(var(--u) * 15);
+  font-weight: 500;
+  color: var(--ivory);
+  white-space: nowrap;
+  transition: box-shadow 0.2s var(--ease-out);
+}
+.pill .i { color: var(--gold); }
+.pill:active { scale: 0.97; }
+@media (prefers-reduced-motion: no-preference) {
+  .pill { transition: box-shadow 0.2s var(--ease-out), scale 160ms var(--ease-out); }
+}
+@media (hover: hover) and (pointer: fine) {
+  .pill:hover { box-shadow: inset 0 0 0 1px var(--gold), 0 calc(var(--u) * 8) calc(var(--u) * 24) color-mix(in oklch, var(--midnight) 30%, transparent); }
+}
+
+.steps {
+  padding-block-start: calc(var(--u) * 28);
+  display: flex;
+  align-items: center;
+  box-shadow: inset 0 1px 0 var(--gold-25);
+}
+.step { display: flex; align-items: center; gap: calc(var(--u) * 14); font-size: calc(var(--u) * 15); font-weight: 500; color: var(--midnight); }
+.step .i { color: var(--gold); }
+.step-line { flex: 1; block-size: calc(var(--u) * 32); padding-inline: calc(var(--u) * 24); display: flex; align-items: center; }
+.step-line::before { content: ""; flex: 1; block-size: 1px; background: var(--gold-25); }
+
+/* Lead form card (hero and booking) */
+.form-card {
+  background: var(--ivory);
+  color: var(--midnight);
+  border-radius: calc(var(--u) * 4);
+  box-shadow: 0 calc(var(--u) * 8) calc(var(--u) * 24) color-mix(in oklch, var(--midnight) 6%, transparent);
+  display: flex;
+  flex-direction: column;
+}
+.form-card :focus-visible { outline-color: var(--coastal); }
+.form-card h2, .form-card h3 { font-family: var(--display); font-weight: 600; color: var(--midnight); }
+.field { display: flex; flex-direction: column; gap: calc(var(--u) * 8); }
+.field label { font-size: calc(var(--u) * 14); font-weight: 500; }
+.field input, .field textarea {
+  inline-size: 100%;
+  block-size: calc(var(--u) * 48);
+  padding-inline: calc(var(--u) * 16);
+  border: 0;
+  border-radius: calc(var(--u) * 2);
+  background: var(--white);
+  box-shadow: inset 0 0 0 1px var(--coastal-24);
+  font-family: var(--body);
+  font-size: max(16px, calc(var(--u) * 16));
+  color: var(--midnight);
+  transition: box-shadow 0.2s var(--ease-out);
+}
+.field textarea { block-size: calc(var(--u) * 140); padding-block: calc(var(--u) * 14); resize: none; line-height: 1.2; }
+.field :is(input, textarea)::placeholder { color: color-mix(in oklch, var(--slate) 70%, transparent); opacity: 1; }
+.field :is(input, textarea):focus { box-shadow: inset 0 0 0 1.5px var(--coastal); }
+.field :is(input, textarea):focus-visible { outline: 0 solid transparent; }
+.field :is(input, textarea):user-invalid { box-shadow: inset 0 0 0 1.5px oklch(55% 0.17 25); }
+.field-error { display: none; font-size: calc(var(--u) * 13); color: oklch(50% 0.17 25); }
+.field:has(:user-invalid) .field-error { display: block; }
+.form-error:not(:empty) { display: block; }
+.consent { display: flex; align-items: flex-start; gap: calc(var(--u) * 8); }
+.consent input {
+  flex: none;
+  inline-size: calc(var(--u) * 13);
+  block-size: calc(var(--u) * 13);
+  margin: calc(var(--u) * 2) 0 0;
+  accent-color: var(--coastal);
+  cursor: pointer;
+}
+.consent label { font-size: calc(var(--u) * 11); line-height: 1.45; color: var(--slate); cursor: pointer; }
+.consent input:user-invalid { outline: 1.5px solid oklch(55% 0.17 25); outline-offset: 1px; }
+.form-success {
+  display: none;
+  flex-direction: column;
+  gap: calc(var(--u) * 12);
+  padding-block: calc(var(--u) * 24);
+}
+.form-success p { font-size: calc(var(--u) * 16); line-height: 1.6; color: var(--slate); }
+.form-card.is-sent .form-body { display: none; }
+.form-card.is-sent .form-success { display: flex; }
+.form-success .check-badge {
+  display: grid;
+  place-items: center;
+  inline-size: calc(var(--u) * 52);
+  block-size: calc(var(--u) * 52);
+  border-radius: 50%;
+  background: var(--sea);
+  color: var(--midnight);
+}
+.form-body { display: flex; flex-direction: column; }
+
+.hero-form {
+  inline-size: calc(var(--u) * 440);
+  padding: calc(var(--u) * 36);
+}
+.hero-form h2 { font-size: calc(var(--u) * 30); }
+.hero-form .form-body, .hero-form { gap: calc(var(--u) * 18); }
+
+/* ---------- Concerns ---------- */
+.concerns { gap: calc(var(--u) * 56); background: var(--sand); }
+.split-head { display: flex; justify-content: space-between; align-items: end; }
+.concerns-head { inline-size: calc(var(--u) * 640); display: flex; flex-direction: column; gap: calc(var(--u) * 20); }
+.concerns .title { font-size: calc(var(--u) * 52); line-height: 1.08; display: flex; flex-direction: column; gap: calc(var(--u) * 2); }
+.count { display: flex; align-items: center; gap: calc(var(--u) * 8); font-size: calc(var(--u) * 15); font-weight: 500; color: var(--sea-deep); }
+.count .i { color: var(--gold); }
+
+.chips { display: flex; flex-direction: column; gap: calc(var(--u) * 16); }
+.chip-row { display: flex; gap: calc(var(--u) * 16); }
+.chip-row + .chip-row { padding-inline-start: calc(var(--u) * 72); }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--u) * 12);
+  block-size: calc(var(--u) * 60);
+  padding-inline: calc(var(--u) * 22) calc(var(--u) * 28);
+  border-radius: calc(var(--u) * 30);
+  background: var(--white);
+  box-shadow: inset 0 0 0 1px var(--border);
+  font-size: calc(var(--u) * 17);
+  font-weight: 500;
+  color: var(--midnight);
+  white-space: nowrap;
+  transition: background-color 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out), color 0.25s var(--ease-out);
+}
+.chip .i:first-child { color: var(--gold); transition: color 0.25s var(--ease-out); }
+.chip .tick { display: none; }
+.chip[aria-pressed="true"] { background: var(--coastal); box-shadow: none; color: var(--ivory); }
+.chip[aria-pressed="true"] .i:first-child { color: var(--ivory); }
+.chip[aria-pressed="true"] .tick { display: block; }
+.chip:active { scale: 0.97; }
+@media (prefers-reduced-motion: no-preference) {
+  .chip { transition: background-color 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out), color 0.25s var(--ease-out), scale 160ms var(--ease-out); }
+}
+@media (hover: hover) and (pointer: fine) {
+  .chip[aria-pressed="false"]:hover { box-shadow: inset 0 0 0 1px var(--coastal); }
+}
+
+.concerns-close {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-block-start: calc(var(--u) * 40);
+  box-shadow: inset 0 1px 0 var(--border);
+}
+.concerns-close p { font-family: var(--display); font-style: italic; font-size: calc(var(--u) * 32); color: var(--deep-gold); }
+
+/* ---------- Approach ---------- */
+.approach { gap: calc(var(--u) * 64); background: var(--ivory); }
+.approach-top { display: flex; gap: calc(var(--u) * 96); }
+.approach-text { flex: 1; display: flex; flex-direction: column; gap: calc(var(--u) * 24); }
+.kicker { font-size: calc(var(--u) * 16); color: var(--sea-deep); }
+.approach .title { font-size: calc(var(--u) * 52); line-height: 1.1; }
+.approach-body { font-size: calc(var(--u) * 18); line-height: 1.65; color: var(--slate); }
+.belief { padding-block-start: calc(var(--u) * 8); font-family: var(--display); font-style: italic; font-size: calc(var(--u) * 22); color: var(--midnight); }
+.approach-photo {
+  flex: none;
+  inline-size: calc(var(--u) * 460);
+  block-size: calc(var(--u) * 460);
+  border-radius: calc(var(--u) * 230) calc(var(--u) * 230) calc(var(--u) * 4) calc(var(--u) * 4);
+  overflow: clip;
+}
+.approach-photo img { inline-size: 100%; block-size: 100%; object-fit: cover; }
+
+.journey {
+  display: flex;
+  gap: calc(var(--u) * 40);
+  padding: calc(var(--u) * 48);
+  border-radius: calc(var(--u) * 4);
+  background: var(--white);
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+.phase { flex: 1; display: flex; flex-direction: column; gap: calc(var(--u) * 18); }
+.phase-mark { display: flex; align-items: center; gap: calc(var(--u) * 16); }
+.phase-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: calc(var(--u) * 52);
+  block-size: calc(var(--u) * 52);
+  border-radius: 50%;
+  background: var(--white);
+  box-shadow: inset 0 0 0 1px var(--gold);
+  color: var(--gold);
+  position: relative;
+  overflow: clip;
+}
+.phase-fill {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--midnight);
+  transform: scale(0);
+}
+.phase-track { flex: 1; block-size: 1px; background: var(--gold); transform-origin: left center; }
+.phase:last-child .phase-track { background: transparent; }
+.phase h3 { font-family: var(--display); font-weight: 600; font-size: calc(var(--u) * 30); color: var(--midnight); }
+.phase p { font-size: calc(var(--u) * 16); line-height: 1.6; color: var(--midnight); }
+.cta-row { display: flex; align-items: center; gap: calc(var(--u) * 28); }
+
+/* ---------- Pillars ---------- */
+.pillars { gap: calc(var(--u) * 56); background: var(--sand); }
+.pillars .title { font-size: calc(var(--u) * 56); }
+.pillars .title > span:first-child { line-height: 1.1; }
+.pillars .title > .accent { line-height: 1.15; }
+.pillars .btn-line { letter-spacing: calc(var(--u) * 0.6); }
+
+/* Never taller than the screen below the header, never so short the text gets cramped */
+.bento { display: flex; gap: calc(var(--u) * 24); block-size: max(min(calc(var(--u) * 900), 100svh - var(--header-h) - calc(var(--u) * 80)), calc(var(--u) * 640)); }
+.bento-side { flex: 1; display: flex; flex-direction: column; gap: calc(var(--u) * 24); }
+.tile {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  border-radius: calc(var(--u) * 4);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: calc(var(--u) * 12);
+  padding: calc(var(--u) * 32);
+  flex: 1;
+}
+.tile-main { flex: none; inline-size: calc(var(--u) * 660); padding: calc(var(--u) * 48); gap: calc(var(--u) * 14); }
+.tile > img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  inline-size: 100%;
+  block-size: 100%;
+  max-width: none;
+  object-fit: cover;
+}
+.tile > img { transition: filter 0.5s var(--ease-out); }
+@media (prefers-reduced-motion: no-preference) {
+  .tile > img { transition: scale 0.9s var(--ease-out), filter 0.5s var(--ease-out); }
+}
+.tile::before { transition: opacity 0.5s var(--ease-out); }
+@media (hover: hover) and (pointer: fine) {
+  .tile:hover > img { scale: 1.04; filter: brightness(1.18) saturate(1.05); }
+  .tile:hover::before { opacity: 0.72; }
+}
+.tile::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg,
+    color-mix(in oklch, var(--ivory) 20%, transparent) 0%,
+    color-mix(in oklch, var(--ivory) 85%, transparent) 30%,
+    color-mix(in oklch, var(--ivory) 97%, transparent) 100%);
+}
+.tile-main::before {
+  /* Anchored to the bottom so the text stays on the dark part when the card gets shorter */
+  background: linear-gradient(180deg,
+    color-mix(in oklch, var(--ivory) 0%, transparent) calc(100% - calc(var(--u) * 675)),
+    color-mix(in oklch, var(--ivory) 95%, transparent) calc(100% - calc(var(--u) * 135)));
+}
+.tagline { font-size: calc(var(--u) * 15); font-weight: 500; color: var(--sea-deep); }
+.tile h3 { font-family: var(--display); font-weight: 500; font-size: calc(var(--u) * 36); line-height: 1.1; color: var(--midnight); }
+.tile-main h3 { font-size: calc(var(--u) * 48); }
+.treatments { display: flex; gap: calc(var(--u) * 24); padding-block: calc(var(--u) * 4); }
+.treatments ul { flex: 1; display: flex; flex-direction: column; gap: calc(var(--u) * 10); }
+.treatments li { display: flex; align-items: center; gap: calc(var(--u) * 10); font-size: calc(var(--u) * 15); line-height: 1.4; color: var(--midnight); }
+.treatments .i { color: var(--gold); }
+.tile .arrow-link { padding-block-start: calc(var(--u) * 6); align-self: flex-start; }
+.tile .arrow-link::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+
+/* ---------- What sets us apart ---------- */
+.apart {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  gap: calc(var(--u) * 72);
+  align-items: center;
+  background: var(--ivory);
+}
+.apart::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset-block-start: calc(var(--u) * 640);
+  inset-inline-start: calc(50% - calc(var(--u) * 920));
+  inline-size: calc(var(--u) * 1840);
+  block-size: calc(var(--u) * 260);
+  background: radial-gradient(50% 50% at 50% 50%, color-mix(in oklch, var(--gold) 18%, transparent), color-mix(in oklch, var(--gold) 0%, transparent));
+}
+.apart-head { inline-size: calc(var(--u) * 960); display: flex; flex-direction: column; align-items: center; gap: calc(var(--u) * 24); text-align: center; }
+.apart-kicker { font-family: var(--display); font-style: italic; font-size: calc(var(--u) * 24); color: var(--deep-gold); }
+.apart .title { font-size: calc(var(--u) * 52); display: flex; flex-direction: column; gap: calc(var(--u) * 24); }
+.apart .title > span:first-child { line-height: 1.1; }
+.apart .title > .accent { line-height: 1.15; }
+.apart-body { font-size: calc(var(--u) * 19); font-weight: 300; line-height: 1.65; color: var(--slate); }
+.apart-cols { inline-size: 100%; display: flex; box-shadow: inset 0 1px 0 var(--border), inset 0 -1px 0 var(--border); }
+.apart-cols li {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--u) * 16);
+  padding: calc(var(--u) * 48) calc(var(--u) * 40);
+  text-align: center;
+}
+.apart-cols li + li { box-shadow: inset 1px 0 0 var(--border); }
+.apart-cols .i { color: var(--gold); }
+.apart-cols h3 { font-family: var(--display); font-weight: 600; font-size: calc(var(--u) * 30); color: var(--midnight); }
+.apart-cols p { font-size: calc(var(--u) * 16); line-height: 1.6; color: var(--slate); }
+.apart-cta { letter-spacing: calc(var(--u) * 0.6); }
+.apart-cols li { transition: background-color 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out); }
+.apart-cols .i, .apart-cols h3 { transition: color 0.25s var(--ease-out); }
+@media (prefers-reduced-motion: no-preference) {
+  .apart-cols .i { transition: color 0.25s var(--ease-out), translate 0.3s var(--ease-out); }
+}
+/* Hover: the column lifts onto a white card and its icon rises */
+@media (hover: hover) and (pointer: fine) {
+  .apart-cols li:hover { background: var(--white); box-shadow: 0 calc(var(--u) * 8) calc(var(--u) * 24) color-mix(in oklch, var(--midnight) 7%, transparent); }
+  .apart-cols li + li:hover { box-shadow: inset 1px 0 0 var(--border), 0 calc(var(--u) * 8) calc(var(--u) * 24) color-mix(in oklch, var(--midnight) 7%, transparent); }
+  .apart-cols li:hover .i { color: var(--deep-gold); translate: 0 calc(var(--u) * -4); }
+  .apart-cols li:hover h3 { color: var(--coastal); }
+}
+
+/* ---------- Membership ---------- */
+.membership {
+  gap: calc(var(--u) * 64);
+  align-items: center;
+  background:
+    radial-gradient(60% 40% at 50% 35%, color-mix(in oklch, var(--gold) 15%, transparent), color-mix(in oklch, var(--gold) 0%, transparent)),
+    var(--midnight);
+}
+.center-head { inline-size: calc(var(--u) * 760); display: flex; flex-direction: column; align-items: center; gap: calc(var(--u) * 20); text-align: center; }
+.center-head .lead { inline-size: 100%; }
+.membership { color: var(--ivory); }
+.membership .title { color: var(--gold); }
+.membership .title > .accent { color: var(--sea); }
+.membership .lead { color: var(--ivory-80); }
+.membership :focus-visible, .site-footer :focus-visible { outline-color: var(--gold); }
+.mark { inline-size: calc(var(--u) * 72); block-size: calc(var(--u) * 56); object-fit: contain; }
+.membership .title { font-size: calc(var(--u) * 64); line-height: 1.08; display: flex; flex-direction: column; gap: calc(var(--u) * 2); }
+
+/* Cards fit the screen below the header: spacing tightens first, the text never shrinks */
+.plans {
+  --fit-space: calc(100svh - var(--header-h) - calc(var(--u) * 80) - calc(var(--u) * 472));
+  inline-size: 100%;
+  display: flex;
+  gap: calc(var(--u) * 32);
+  min-block-size: min(calc(var(--u) * 750), 100svh - var(--header-h) - calc(var(--u) * 80));
+}
+.plan {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(calc(var(--u) * 12), var(--fit-space) * 28 / 278, calc(var(--u) * 28));
+  padding: clamp(calc(var(--u) * 24), var(--fit-space) * 48 / 278, calc(var(--u) * 48));
+  border-radius: calc(var(--u) * 4);
+}
+.plan-ascend { background: var(--ivory); color: var(--midnight); }
+.plan-vitality { background: var(--coastal); color: var(--ivory); }
+.plan-tag { align-self: flex-start; padding: calc(var(--u) * 6) calc(var(--u) * 12); border-radius: calc(var(--u) * 2); font-size: calc(var(--u) * 12); font-weight: 600; }
+.plan-ascend .plan-tag { background: var(--sand); color: var(--midnight); }
+.plan-vitality .plan-tag { box-shadow: inset 0 0 0 1px var(--gold); color: var(--gold); }
+.plan h3 { font-family: var(--display); font-weight: 600; font-size: calc(var(--u) * 38); line-height: 1.1; }
+.price { display: flex; align-items: flex-end; gap: calc(var(--u) * 8); }
+.price strong { font-family: var(--display); font-weight: 500; font-size: calc(var(--u) * 80); line-height: 0.9; font-variant-numeric: lining-nums; }
+.price span { font-size: calc(var(--u) * 16); }
+.plan-desc { font-size: calc(var(--u) * 17); line-height: 1.6; }
+.plan-rule { block-size: 1px; flex: none; }
+.plan-ascend .price strong { color: var(--coastal); }
+.plan-ascend :is(.price span, .plan-desc) { color: var(--slate); }
+.plan-ascend .plan-rule { background: var(--midnight-12); }
+.plan-vitality .price strong { color: var(--gold); }
+.plan-vitality :is(.price span, .plan-desc) { color: var(--ivory-70); }
+.plan-vitality .plan-rule { background: var(--gold-40); }
+.benefits { flex: 1; display: flex; flex-direction: column; gap: calc(var(--u) * 16); }
+.benefits li { display: flex; gap: calc(var(--u) * 14); font-size: calc(var(--u) * 17); line-height: 1.4; }
+.plan-ascend .benefits .i { color: var(--coastal); }
+.plan-vitality .benefits .i { color: var(--gold); }
+.plan .btn { block-size: calc(var(--u) * 52); inline-size: 100%; }
+.plan-vitality .btn { background: var(--gold-8); box-shadow: inset 0 0 0 1.5px var(--gold); color: var(--ivory); }
+@media (hover: hover) and (pointer: fine) {
+  .plan-vitality .btn:hover { background: color-mix(in oklch, var(--gold) 18%, transparent); }
+}
+.fine-print { font-size: calc(var(--u) * 14); color: var(--ivory-60); }
+
+/* Hover: a soft white and gold glow around the card */
+.plan {
+  --plan-ring: 0 0 0 0 transparent;
+  --plan-glow:
+    0 0 0 0 color-mix(in oklch, var(--white) 0%, transparent),
+    0 0 0 0 color-mix(in oklch, var(--gold) 0%, transparent);
+  box-shadow: var(--plan-ring), var(--plan-glow);
+  transition: box-shadow 0.35s var(--ease-out);
+}
+.plan-vitality { --plan-ring: inset 0 0 0 1px var(--gold); }
+.plan:is(:hover, .is-tapped) {
+  --plan-glow:
+    0 0 calc(var(--u) * 22) color-mix(in oklch, var(--white) 38%, transparent),
+    0 0 calc(var(--u) * 72) color-mix(in oklch, var(--gold) 55%, transparent);
+}
+@media (hover: none), (pointer: coarse) {
+  .plan:hover:not(.is-tapped) {
+    --plan-glow:
+      0 0 0 0 color-mix(in oklch, var(--white) 0%, transparent),
+      0 0 0 0 color-mix(in oklch, var(--gold) 0%, transparent);
+  }
+}
+
+/* ---------- Team ---------- */
+.team {
+  gap: calc(var(--u) * 72);
+  align-items: center;
+  background:
+    radial-gradient(60% 30% at 50% 0%, color-mix(in oklch, var(--sea) 12%, transparent), color-mix(in oklch, var(--sea) 0%, transparent)),
+    var(--ivory);
+}
+.team .title { font-size: calc(var(--u) * 56); line-height: 1.08; display: flex; flex-direction: column; gap: calc(var(--u) * 2); }
+.team .center-head .lead { font-size: calc(var(--u) * 18); line-height: 1.65; }
+.profiles { inline-size: 100%; display: flex; gap: calc(var(--u) * 32); }
+.profile {
+  flex: 1;
+  display: flex;
+  gap: calc(var(--u) * 28);
+  padding: calc(var(--u) * 36);
+  min-block-size: calc(var(--u) * 388);
+  border-radius: calc(var(--u) * 4);
+  background: var(--white);
+  box-shadow: inset 0 0 0 1px var(--gold-30);
+}
+.profile img { flex: none; inline-size: calc(var(--u) * 200); block-size: calc(var(--u) * 250); border-radius: calc(var(--u) * 2); object-fit: cover; }
+.profile-copy { flex: 1; display: flex; flex-direction: column; gap: calc(var(--u) * 12); }
+.profile h3 { font-family: var(--display); font-weight: 600; font-size: calc(var(--u) * 27); line-height: 1.15; color: var(--midnight); }
+.role { font-size: calc(var(--u) * 14); font-weight: 500; line-height: 1.45; color: var(--sea-deep); }
+.bio { font-size: calc(var(--u) * 16); font-weight: 300; line-height: 1.6; color: var(--slate); }
+.quote { font-family: var(--display); font-style: italic; font-size: calc(var(--u) * 21); line-height: 1.3; color: var(--midnight); }
+.team-foot { display: flex; flex-direction: column; align-items: center; gap: calc(var(--u) * 20); }
+.team-foot p { font-size: calc(var(--u) * 14); color: var(--slate); text-align: center; }
+
+/* ---------- Booking ---------- */
+.booking { flex-direction: row; align-items: flex-start; gap: calc(var(--u) * 80); background: var(--sand); }
+.booking-info { flex: none; inline-size: calc(var(--u) * 460); display: flex; flex-direction: column; gap: calc(var(--u) * 36); }
+.booking .title { font-size: calc(var(--u) * 52); line-height: 1.08; display: flex; flex-direction: column; gap: calc(var(--u) * 2); }
+.booking-lead { font-size: calc(var(--u) * 18); font-weight: 300; line-height: 1.6; color: var(--midnight); }
+.contact-row { display: flex; gap: calc(var(--u) * 18); padding-block: calc(var(--u) * 20); box-shadow: inset 0 -1px 0 var(--border); }
+.contact-row > .i { color: var(--coastal); }
+.contact-row div { flex: 1; display: flex; flex-direction: column; gap: calc(var(--u) * 4); }
+.contact-row strong { font-size: calc(var(--u) * 13); font-weight: 600; }
+.contact-row :is(a, address) { font-size: calc(var(--u) * 17); line-height: 1.5; font-style: normal; transition: color 0.2s var(--ease-out); }
+
+.book-form { flex: 1; padding: calc(var(--u) * 48); }
+.book-form h2 { font-size: calc(var(--u) * 32); }
+.book-form .form-body, .book-form { gap: calc(var(--u) * 24); }
+.field-row { display: flex; gap: calc(var(--u) * 16); }
+.field-row .field { flex: 1; }
+.privacy { display: flex; align-items: center; gap: calc(var(--u) * 8); font-size: calc(var(--u) * 13); color: var(--midnight); }
+.privacy .i { color: var(--coastal); }
+
+/* ---------- Footer ---------- */
+.site-footer { padding: calc(var(--u) * 96) var(--pad-x) calc(var(--u) * 48); display: flex; flex-direction: column; gap: calc(var(--u) * 48); background: var(--midnight); color: var(--ivory); }
+.footer-top { display: flex; justify-content: space-between; }
+.footer-brand { inline-size: calc(var(--u) * 400); display: flex; flex-direction: column; gap: calc(var(--u) * 20); }
+.footer-brand img { inline-size: calc(var(--u) * 115); block-size: calc(var(--u) * 90); object-fit: contain; }
+.footer-brand img {
+  filter: drop-shadow(0 0 0 color-mix(in oklch, var(--gold) 0%, transparent));
+  transition: filter 0.4s var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .footer-brand img:hover {
+    filter:
+      drop-shadow(0 0 calc(var(--u) * 8) color-mix(in oklch, var(--gold) 70%, transparent))
+      drop-shadow(0 0 calc(var(--u) * 22) color-mix(in oklch, var(--gold) 45%, transparent));
+  }
+}
+.footer-brand p { font-family: var(--display); font-style: italic; font-size: calc(var(--u) * 26); color: var(--gold); }
+.footer-cols { display: flex; gap: calc(var(--u) * 64); }
+.footer-col { display: flex; flex-direction: column; gap: calc(var(--u) * 12); font-size: calc(var(--u) * 15); color: var(--ivory-80); }
+.footer-col h2 { font-family: var(--body); font-size: calc(var(--u) * 14); font-weight: 600; letter-spacing: calc(var(--u) * 0.6); color: var(--ivory); }
+.footer-col a { transition: color 0.2s var(--ease-out); }
+.footer-cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: calc(var(--u) * 28) calc(var(--u) * 32);
+  border-radius: calc(var(--u) * 4);
+  box-shadow: inset 0 0 0 1px var(--gold);
+}
+.footer-cta p { font-family: var(--display); font-weight: 500; font-size: calc(var(--u) * 28); color: var(--ivory); }
+.legal { display: flex; justify-content: space-between; padding-block-start: calc(var(--u) * 24); box-shadow: inset 0 1px 0 var(--gold-25); font-size: calc(var(--u) * 14); color: var(--ivory-80); }
+
+/* Hide content that GSAP will reveal, only when JS and motion are on */
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-intro], .js [data-reveal] { visibility: hidden; }
+}
+
+/* Desktop wraps text greedily, like the design tool */
+@container page (width >= 1200px) {
+  .hero-row, .hero .pill, .steps { --u: var(--hu); }
+  .page > *, .page h1, .page h2, .page h3 { text-wrap: wrap; }
+}
+
+@container page (width >= 1200px) {
+  .btn { line-height: calc(var(--u) * 18); }
+  .arrow-link { line-height: calc(var(--u) * 18); }
+  .lead { line-height: calc(var(--u) * 30); }
+  .nav a, .header-phone { line-height: calc(var(--u) * 18); }
+  .eyebrow { line-height: calc(var(--u) * 19); }
+  .hero h1 { line-height: calc(var(--u) * 82); }
+  .pill { line-height: calc(var(--u) * 18); }
+  .step { line-height: calc(var(--u) * 18); }
+  .field label { line-height: calc(var(--u) * 17); }
+  .field-error { line-height: calc(var(--u) * 16); }
+  .form-success p { line-height: calc(var(--u) * 26); }
+  .hero-form h2 { line-height: calc(var(--u) * 36); }
+  .concerns .title { line-height: calc(var(--u) * 56); }
+  .count { line-height: calc(var(--u) * 18); }
+  .chip { line-height: calc(var(--u) * 21); }
+  .concerns-close p { line-height: calc(var(--u) * 39); }
+  .kicker { line-height: calc(var(--u) * 19); }
+  .approach .title { line-height: calc(var(--u) * 57); }
+  .approach-body { line-height: calc(var(--u) * 30); }
+  .belief { line-height: calc(var(--u) * 27); }
+  .phase h3 { line-height: calc(var(--u) * 36); }
+  .phase p { line-height: calc(var(--u) * 26); }
+  .pillars .title { line-height: calc(var(--u) * 68); }
+  .tagline { line-height: calc(var(--u) * 18); }
+  .tile h3 { line-height: calc(var(--u) * 40); }
+  .tile-main h3 { line-height: calc(var(--u) * 58); }
+  .treatments li { line-height: calc(var(--u) * 21); }
+  .apart-kicker { line-height: calc(var(--u) * 29); }
+  .apart .title { line-height: calc(var(--u) * 63); }
+  .apart-body { line-height: calc(var(--u) * 31); }
+  .apart-cols h3 { line-height: calc(var(--u) * 36); }
+  .apart-cols p { line-height: calc(var(--u) * 26); }
+  .membership .title { line-height: calc(var(--u) * 69); }
+  .plan-tag { line-height: calc(var(--u) * 15); }
+  .plan h3 { line-height: calc(var(--u) * 42); }
+  .price strong { line-height: calc(var(--u) * 72); }
+  .price span { line-height: calc(var(--u) * 19); }
+  .plan-desc { line-height: calc(var(--u) * 27); }
+  .benefits li { line-height: calc(var(--u) * 24); }
+  .fine-print { line-height: calc(var(--u) * 17); }
+  .team .title { line-height: calc(var(--u) * 60); }
+  .team .center-head .lead { line-height: calc(var(--u) * 30); }
+  .profile h3 { line-height: calc(var(--u) * 31); }
+  .role { line-height: calc(var(--u) * 20); }
+  .bio { line-height: calc(var(--u) * 26); }
+  .quote { line-height: calc(var(--u) * 27); }
+  .team-foot p { line-height: calc(var(--u) * 17); }
+  .booking .title { line-height: calc(var(--u) * 56); }
+  .booking-lead { line-height: calc(var(--u) * 29); }
+  .contact-row strong { line-height: calc(var(--u) * 16); }
+  .contact-row :is(a, address) { line-height: calc(var(--u) * 26); }
+  .book-form h2 { line-height: calc(var(--u) * 39); }
+  .privacy { line-height: calc(var(--u) * 16); }
+  .footer-brand p { line-height: calc(var(--u) * 31); }
+  .footer-col { line-height: calc(var(--u) * 18); }
+  .footer-col h2 { line-height: calc(var(--u) * 17); }
+  .footer-cta p { line-height: calc(var(--u) * 34); }
+  .legal { line-height: calc(var(--u) * 17); }
+  .apart .title > span:first-child { line-height: calc(var(--u) * 57); }
+  .apart .title > .accent { line-height: calc(var(--u) * 60); }
+  .pillars .title > span:first-child { line-height: calc(var(--u) * 62); }
+  .pillars .title > .accent { line-height: calc(var(--u) * 64); }
+}
+
+/* =====================================================================
+   Tablet and phone: below 1200px the scaled desktop gets too small,
+   so the layout reflows and sizes stop scaling.
+   ===================================================================== */
+@container page (width < 1200px) {
+  .page > * {
+    --u: 1px;
+    --pad-x: clamp(20px, 6cqi, 56px);
+    --pad-y: clamp(72px, 12cqi, 112px);
+    --header-h: 72px;
+  }
+
+  .site-header { block-size: 72px; }
+  .brand img { inline-size: 52px; block-size: 40px; }
+  .nav, .header-phone span { display: none; }
+  .header-actions { gap: 4px; }
+  .header-phone {
+    display: grid;
+    place-items: center;
+    inline-size: 44px;
+    block-size: 44px;
+  }
+  .header-actions .btn { block-size: 40px; padding-inline: 16px; font-size: 14px; letter-spacing: 0.4px; margin-inline-start: 6px; }
+  .menu-btn { display: grid; place-items: center; inline-size: 44px; block-size: 44px; color: var(--midnight); margin-inline-end: -10px; }
+  .menu-btn:active { scale: 0.94; }
+
+  /* Hero */
+  .hero-row { display: contents; }
+  .hero-gap { display: none; }
+  .hero .pill { margin-block-end: 0; }
+  .hero-media::after {
+    background:
+      linear-gradient(180deg,
+        color-mix(in oklch, var(--ivory) 78%, transparent) 0%,
+        color-mix(in oklch, var(--ivory) 62%, transparent) 35%,
+        color-mix(in oklch, var(--ivory) 88%, transparent) 70%,
+        var(--ivory) 100%);
+  }
+  .hero-inner {
+    flex: 1;
+    inline-size: auto;
+    padding: calc(72px + clamp(40px, 9cqi, 72px)) var(--pad-x) clamp(40px, 8cqi, 64px);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    align-content: center;
+    gap: 40px clamp(32px, 6cqi, 56px);
+  }
+  .hero-panel { flex: 1 1 420px; inline-size: auto; gap: 24px; }
+  .hero-row .hero-panel { margin-block-start: 0; }
+  .eyebrow { font-size: 15px; }
+  .hero h1 { font-size: clamp(46px, 11cqi, 80px); letter-spacing: -0.5px; }
+  .hero .lead { inline-size: auto; max-inline-size: 34rem; font-size: clamp(17px, 2.4cqi, 19px); }
+  .hero-buttons { flex-wrap: wrap; gap: 12px; }
+  .hero-buttons .btn { flex: 1 1 auto; }
+  .hero-form { flex: 1 1 360px; inline-size: auto; max-inline-size: 560px; padding: clamp(24px, 5cqi, 36px); }
+  .hero .pill { order: 3; font-size: 14px; padding-inline: 22px; max-inline-size: 100%; }
+  .hero .pill span { white-space: normal; }
+  .steps {
+    order: 4;
+    inline-size: 100%;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    align-items: flex-start;
+  }
+  .step { flex: 1 1 180px; }
+  .step-line { display: none; }
+
+  /* Concerns */
+  .split-head { flex-direction: column; align-items: flex-start; gap: 24px; }
+  .concerns-head, .center-head { inline-size: 100%; max-inline-size: 760px; }
+  :is(.concerns, .approach, .booking) .title { font-size: clamp(36px, 7.5cqi, 52px); }
+  .pillars .title, .team .title { font-size: clamp(36px, 7.5cqi, 56px); }
+  .membership .title { font-size: clamp(42px, 9cqi, 64px); }
+  .lead { font-size: clamp(17px, 2.4cqi, 19px); }
+  .chips { flex-direction: row; flex-wrap: wrap; gap: 10px; }
+  .chip-row { display: contents; }
+  .chip { block-size: 52px; font-size: 16px; padding-inline: 18px 22px; gap: 10px; }
+  .concerns-close { flex-direction: column; align-items: flex-start; gap: 24px; }
+  .concerns-close p { font-size: clamp(24px, 4.5cqi, 32px); }
+
+  /* Approach */
+  .approach-top { flex-wrap: wrap-reverse; gap: 40px 56px; align-items: flex-end; }
+  .approach-text { flex: 1 1 420px; }
+  .approach-photo { inline-size: min(100%, 460px); block-size: auto; aspect-ratio: 1; }
+  .journey { flex-wrap: wrap; padding: clamp(24px, 5cqi, 48px); gap: 36px; }
+  .phase { flex: 1 1 220px; }
+  .phase h3 { font-size: 28px; }
+  .cta-row { flex-wrap: wrap; gap: 20px 28px; }
+
+  /* Pillars */
+  .bento { block-size: auto; flex-wrap: wrap; }
+  .tile { min-block-size: 420px; padding: clamp(24px, 5cqi, 32px); }
+  .tile-main { flex: 1 1 420px; inline-size: auto; min-block-size: 560px; padding: clamp(24px, 5cqi, 48px); }
+  .bento-side { flex: 1 1 380px; }
+  .tile-main h3 { font-size: clamp(36px, 7cqi, 48px); }
+  .tile-main::before {
+    background: linear-gradient(180deg,
+      color-mix(in oklch, var(--ivory) 10%, transparent) 0%,
+      color-mix(in oklch, var(--ivory) 80%, transparent) 40%,
+      color-mix(in oklch, var(--ivory) 97%, transparent) 100%);
+  }
+  .contact-row :is(a, address) { font-size: clamp(15px, 4.2cqi, 17px); }
+  .treatments { flex-wrap: wrap; row-gap: 10px; }
+  .treatments ul { flex: 1 1 200px; }
+
+  /* What sets us apart */
+  .apart-head { inline-size: 100%; max-inline-size: 760px; }
+  .apart .title { font-size: clamp(36px, 7.5cqi, 52px); gap: 12px; }
+  .apart-body { font-size: clamp(17px, 2.4cqi, 19px); }
+  .apart-cols { flex-wrap: wrap; }
+  .apart-cols li { flex: 1 1 220px; padding: 36px 24px; }
+  .apart-cols li + li { box-shadow: inset 0 1px 0 var(--border); }
+  .apart::before { inset-block-start: auto; inset-block-end: 0; }
+
+  /* Membership */
+  .plans { flex-wrap: wrap; min-block-size: 0; gap: 24px; }
+  .plan { flex: 1 1 340px; padding: clamp(28px, 5cqi, 48px); gap: 24px; }
+  .price strong { font-size: clamp(64px, 12cqi, 80px); }
+  .benefits { flex: none; }
+  .plan .btn { margin-block-start: auto; }
+
+  /* Team */
+  .profiles { flex-wrap: wrap; gap: 24px; }
+  .profile { flex: 1 1 440px; flex-wrap: wrap; min-block-size: 0; padding: clamp(24px, 5cqi, 36px); }
+  .profile img { inline-size: min(200px, 100%); }
+  .profile-copy { flex: 1 1 240px; }
+
+  /* Booking */
+  .booking { flex-direction: column; align-items: stretch; gap: 48px; }
+  .booking-info { inline-size: 100%; max-inline-size: 640px; }
+  .book-form { padding: clamp(24px, 5cqi, 48px); }
+  .field-row { flex-wrap: wrap; }
+  .field-row .field { flex: 1 1 220px; }
+  .privacy { align-items: flex-start; }
+  .contact-row a[href^="mailto"] { overflow-wrap: anywhere; }
+
+  /* Footer */
+  .site-footer { padding-block: clamp(64px, 10cqi, 96px) 40px; }
+  .footer-top { flex-direction: column; gap: 40px; }
+  .footer-brand { inline-size: auto; }
+  .footer-cols { flex-wrap: wrap; gap: 32px 48px; }
+  .footer-col a[href^="mailto"] { overflow-wrap: anywhere; }
+  .footer-cta { flex-direction: column; align-items: flex-start; gap: 20px; padding: 28px clamp(20px, 5cqi, 32px); }
+  .footer-cta p { font-size: clamp(24px, 4.5cqi, 28px); }
+  .legal { flex-direction: column; gap: 8px; }
+}
+
+@container page (width < 480px) {
+  .header-actions .btn { display: none; }
+  .hero-buttons .btn { inline-size: 100%; }
+  .chip { flex: 1 1 auto; justify-content: flex-start; }
+}
+
+/* =====================================================================
+   Hero on tablet and phone: one full screen, sized from the screen.
+   The hero is a size container, so everything inside scales with its
+   height (cqh) as well as its width (cqi). Less important items drop
+   out on short screens instead of pushing the hero taller.
+   ===================================================================== */
+.quick-book { display: none; }
+
+@container page (width < 1200px) {
+  .page > * { --pad-y: clamp(64px, 11svh, 112px); }
+
+  .hero { container: hero / size; }
+  .hero .hero-form { display: none; }
+
+  .hero-inner {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    align-content: normal;
+    gap: clamp(14px, 3.2cqh, 36px);
+    padding:
+      calc(72px + clamp(12px, 4cqh, 56px))
+      var(--pad-x)
+      calc(clamp(16px, 4cqh, 44px) + env(safe-area-inset-bottom, 0px));
+  }
+  .hero-row .hero-panel {
+    flex: 0 1 auto;
+    margin-block: auto;
+    inline-size: 100%;
+    max-inline-size: 680px;
+    gap: clamp(10px, 2.4cqh, 24px);
+  }
+  .eyebrow { font-size: clamp(13px, 1.9cqh, 16px); }
+  .hero h1 { font-size: clamp(32px, min(11.5cqi, 7.2cqh), 80px); }
+  .hero .lead { font-size: clamp(15px, min(4.4cqi, 2.3cqh), 19px); line-height: 1.55; }
+  .hero-buttons { gap: clamp(8px, 1.4cqh, 12px); }
+  .hero-buttons .btn { block-size: clamp(44px, 6cqh, 52px); }
+  .hero .pill { block-size: clamp(44px, 6.4cqh, 56px); }
+
+  /* Steps: one compact row */
+  .steps {
+    flex-wrap: nowrap;
+    gap: 12px;
+    padding-block-start: clamp(14px, 2.6cqh, 28px);
+  }
+  .step { flex: 1 1 0; font-size: clamp(13px, 1.8cqh, 15px); line-height: 1.3; }
+
+  /* Hero form, moved under the hero */
+  .quick-book:has(.hero-form) {
+    display: flex;
+    justify-content: center;
+    padding: clamp(40px, 7svh, 72px) var(--pad-x) 0;
+    background: var(--sand);
+  }
+  .quick-book .hero-form { flex: 1 1 auto; inline-size: auto; max-inline-size: 560px; }
+}
+
+@container page (width < 640px) {
+  .step { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .step .i { --s: 22; }
+}
+
+/* Short screens: drop the least important hero items first */
+@container hero (height < 760px) { .steps { display: none; } }
+@container hero (height < 600px) { .hero .pill { display: none; } }
+@container hero (height < 480px) {
+  .hero-inner { padding-block-start: calc(72px + 10px); }
+  .hero h1 { font-size: clamp(32px, 11cqh, 56px); }
+  .hero h1 > span { display: inline; }
+  .hero h1 > span + span::before { content: " "; }
+  .hero-buttons { flex-wrap: nowrap; }
+  .hero-buttons .btn { inline-size: auto; flex: 0 1 auto; padding-inline: 20px; }
+}
+@container hero (height < 400px) {
+  .hero .lead {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+}
+
+/* =====================================================================
+   Touch screens: hover effects play on tap instead.
+   Buttons and links flash their hover look when tapped; a pillar
+   card shows its hover look on the first tap (a tap on its
+   "Explore your options" link goes straight through).
+   ===================================================================== */
+@media (hover: none), (pointer: coarse) {
+  .btn-gold:is(:active, .is-tapped) { background: var(--gold-hover); }
+  .btn-line:is(:active, .is-tapped) { background: var(--sand-hover); }
+  .btn-navy:is(:active, .is-tapped) { background: var(--coastal-hover); }
+  .plan-vitality .btn:is(:active, .is-tapped) { background: color-mix(in oklch, var(--gold) 18%, transparent); }
+  .arrow-link.is-tapped .i, .tile.is-active .arrow-link .i { translate: calc(var(--u) * 4) 0; }
+  .arrow-link.is-tapped span, .tile.is-active .arrow-link span { color: var(--deep-gold); }
+  :is(.nav a, .header-phone, .contact-row a):is(:active, .is-tapped) { color: var(--deep-gold); }
+  .footer-col a:is(:active, .is-tapped) { color: var(--gold); }
+  .pill:is(:active, .is-tapped) { box-shadow: inset 0 0 0 1px var(--gold), 0 calc(var(--u) * 8) calc(var(--u) * 24) color-mix(in oklch, var(--midnight) 30%, transparent); }
+  .chip[aria-pressed="false"]:is(:active, .is-tapped) { box-shadow: inset 0 0 0 1px var(--coastal); }
+  .tile.is-active > img { scale: 1.04; filter: brightness(1.18) saturate(1.05); }
+  .tile.is-active::before { opacity: 0.72; }
+  .apart-cols li.is-tapped { background: var(--white); }
+  .apart-cols li.is-tapped .i { color: var(--deep-gold); translate: 0 calc(var(--u) * -4); }
+  .apart-cols li.is-tapped h3 { color: var(--coastal); }
+  .footer-brand img.is-active {
+    filter:
+      drop-shadow(0 0 calc(var(--u) * 8) color-mix(in oklch, var(--gold) 70%, transparent))
+      drop-shadow(0 0 calc(var(--u) * 22) color-mix(in oklch, var(--gold) 45%, transparent));
+  }
+}
+
+/* =====================================================================
+   Tablet (and phones held sideways): the couple on the left,
+   the hero text on the right.
+   ===================================================================== */
+@container page (640px <= width < 1200px) {
+  /* Couple pushed to the left edge, clear of the text */
+  .hero-media img { object-position: 50% center; }
+  @media (orientation: landscape) { .hero-media img { object-position: 100% center; } }
+  .hero-media::after {
+    background:
+      linear-gradient(180deg,
+        color-mix(in oklch, var(--ivory) 0%, transparent) 60%,
+        color-mix(in oklch, var(--ivory) 80%, transparent) 100%),
+      linear-gradient(90deg,
+        color-mix(in oklch, var(--ivory) 10%, transparent) 0%,
+        color-mix(in oklch, var(--ivory) 15%, transparent) 42%,
+        color-mix(in oklch, var(--ivory) 78%, transparent) 56%,
+        color-mix(in oklch, var(--ivory) 88%, transparent) 100%);
+  }
+  .hero-row .hero-panel {
+    align-self: flex-end;
+    inline-size: 48%;
+    max-inline-size: 560px;
+  }
+  .hero h1 { font-size: clamp(32px, min(8cqi, 7.2cqh), 72px); }
+  .hero .lead { max-inline-size: none; }
+  .hero-buttons .btn { flex: 1 1 100%; }
+  .hero .pill { align-self: flex-end; inline-size: 48%; max-inline-size: 560px; justify-content: center; }
+}
+@container page (640px <= width < 1200px) {
+  @container hero (height < 480px) {
+    .hero h1 { font-size: clamp(28px, 9cqh, 44px); }
+    .hero-buttons { flex-wrap: wrap; }
+    .hero-buttons .btn { flex: 1 1 auto; padding-inline: 16px; }
+  }
+}
+
+/* Phones held upright: both people visible, overlay eased off around them */
+@container page (width < 640px) {
+  .hero-media img { object-position: 50% center; }
+  .hero-media::after {
+    background:
+      linear-gradient(180deg,
+        color-mix(in oklch, var(--ivory) 80%, transparent) 0%,
+        color-mix(in oklch, var(--ivory) 70%, transparent) 30%,
+        color-mix(in oklch, var(--ivory) 64%, transparent) 55%,
+        color-mix(in oklch, var(--ivory) 74%, transparent) 78%,
+        color-mix(in oklch, var(--ivory) 96%, transparent) 100%);
+  }
+}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="i-activity" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></g></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></g></symbol><symbol id="i-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></g></symbol><symbol id="i-battery-low" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="10" x="2" y="7" rx="2" ry="2" /> <line x1="22" x2="22" y1="11" y2="13" /> <line x1="6" x2="6" y1="11" y2="13" /></g></symbol><symbol id="i-brain" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" /> <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" /> <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" /> <path d="M17.599 6.5a3 3 0 0 0 .399-1.375" /> <path d="M6.003 5.125A3 3 0 0 0 6.401 6.5" /> <path d="M3.477 10.896a4 4 0 0 1 .585-.396" /> <path d="M19.938 10.5a4 4 0 0 1 .585.396" /> <path d="M6 18a4 4 0 0 1-1.967-.516" /> <path d="M19.967 17.484A4 4 0 0 1 18 18" /></g></symbol><symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></g></symbol><symbol id="i-circle-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <path d="m9 12 2 2 4-4" /></g></symbol><symbol id="i-clipboard-list" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /> <path d="M12 11h4" /> <path d="M12 16h4" /> <path d="M8 11h.01" /> <path d="M8 16h.01" /></g></symbol><symbol id="i-dumbbell" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.4 14.4 9.6 9.6" /> <path d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z" /> <path d="m21.5 21.5-1.4-1.4" /> <path d="M3.9 3.9 2.5 2.5" /> <path d="M6.404 12.768a2 2 0 1 1-2.829-2.829l1.768-1.767a2 2 0 1 1-2.828-2.829l2.828-2.828a2 2 0 1 1 2.829 2.828l1.767-1.768a2 2 0 1 1 2.829 2.829z" /></g></symbol><symbol id="i-flower-2" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1" /> <circle cx="12" cy="8" r="2" /> <path d="M12 10v12" /> <path d="M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5Z" /> <path d="M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5Z" /></g></symbol><symbol id="i-handshake" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3" /> <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" /> <path d="m21 3 1 11h-2" /> <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" /> <path d="M3 4h8" /></g></symbol><symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></g></symbol><symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /> <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g></symbol><symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2" /> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></g></symbol><symbol id="i-map-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></g></symbol><symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12" /> <line x1="4" x2="20" y1="6" y2="6" /> <line x1="4" x2="20" y1="18" y2="18" /></g></symbol><symbol id="i-message-circle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></g></symbol><symbol id="i-message-circle-heart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /> <path d="M15.8 9.2a2.5 2.5 0 0 0-3.5 0l-.3.4-.35-.3a2.42 2.42 0 1 0-3.2 3.6l3.6 3.5 3.6-3.5c1.2-1.2 1.1-2.7.2-3.7" /></g></symbol><symbol id="i-route" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3" /> <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /> <circle cx="18" cy="5" r="3" /></g></symbol><symbol id="i-scale" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /> <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" /> <path d="M7 21h10" /> <path d="M12 3v18" /> <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" /></g></symbol><symbol id="i-shield-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></g></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></g></symbol><symbol id="i-sunrise" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v8" /> <path d="m4.93 10.93 1.41 1.41" /> <path d="M2 18h2" /> <path d="M20 18h2" /> <path d="m19.07 10.93-1.41 1.41" /> <path d="M22 22H2" /> <path d="m8 6 4-4 4 4" /> <path d="M16 18a4 4 0 0 0-8 0" /></g></symbol><symbol id="i-user-round-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21a8 8 0 0 1 13.292-6" /> <circle cx="10" cy="8" r="5" /> <path d="m16 19 2 2 4-4" /></g></symbol><symbol id="i-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></g></symbol></svg>
+<div class="page">
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Coastal Longevity Club home">
+    <img src="images/web/clc-logo-navy.webp" alt="Coastal Longevity Club" width="360" height="282">
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#approach">How it works</a>
+    <a href="#membership">Membership</a>
+    <a href="#team">Our Team</a>
+  </nav>
+  <div class="header-actions">
+    <a class="btn btn-navy" href="#book">Book a Consultation</a>
+    <button class="menu-btn" type="button" popovertarget="mobile-nav" aria-label="Open menu"><svg class="i s24" aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<div id="mobile-nav" class="mobile-nav" popover>
+  <button class="close" type="button" popovertarget="mobile-nav" popovertargetaction="hide" aria-label="Close menu"><svg class="i s24" aria-hidden="true"><use href="#i-x"/></svg></button>
+  <nav aria-label="Mobile">
+    <ul>
+      <li><a href="#concerns">Your Concerns</a></li>
+      <li><a href="#approach">How it works</a></li>
+      <li><a href="#pillars">Three Pillars</a></li>
+      <li><a href="#membership">Membership</a></li>
+      <li><a href="#team">Our Team</a></li>
+    </ul>
+    <a class="btn btn-navy" href="#book">Book a Consultation</a>
+  </nav>
+</div>
+
+<main id="top">
+<!-- Hero -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-media" aria-hidden="true">
+    <picture>
+      <!-- Phones held upright: a portrait crop framed on both people -->
+      <source media="(max-width: 639px) and (orientation: portrait)" srcset="images/web/hero-mobile.webp" type="image/webp" width="1260" height="1956">
+      <source media="(max-width: 639px) and (orientation: portrait)" srcset="images/web/hero-mobile.jpg" type="image/jpeg" width="1260" height="1956">
+      <img src="images/senior-couple-doing-exercises-wide-v1.jpg" alt="" width="1655" height="978" fetchpriority="high" decoding="async">
+    </picture>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-gap" aria-hidden="true"></div>
+    <div class="hero-row">
+    <div class="hero-panel hero-shadow">
+      <p class="eyebrow" data-intro>Physician-led longevity care in St. Petersburg, FL</p>
+      <h1 id="hero-title" class="title">
+        <span data-intro>Age Better.</span>
+        <span class="accent" data-intro>Feel Better.</span>
+        <span data-intro>Live Better.</span>
+      </h1>
+      <p class="lead" data-intro>Physician-led longevity care for adults who feel healthy, but not quite like themselves. Your path starts with a conversation, not a treatment menu.</p>
+      <div class="hero-buttons" data-intro>
+        <a class="btn btn-navy" href="#concerns">Start Your Longevity Journey</a>
+        <a class="btn btn-line" href="#membership">Explore Membership</a>
+      </div>
+    </div>
+
+    <form class="form-card hero-form" data-intro data-lead-form>
+      <div class="form-body">
+        <h2>Book your consultation</h2>
+        <div class="field">
+          <label for="h-first">First name *</label>
+          <input id="h-first" name="first_name" autocomplete="given-name" placeholder="First name" required>
+          <span class="field-error">Please add your first name.</span>
+        </div>
+        <div class="field">
+          <label for="h-last">Last name *</label>
+          <input id="h-last" name="last_name" autocomplete="family-name" placeholder="Last name" required>
+          <span class="field-error">Please add your last name.</span>
+        </div>
+        <div class="field">
+          <label for="h-phone">Phone *</label>
+          <input id="h-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(555) 555-5555" required minlength="10">
+          <span class="field-error">Please add a phone number we can reach.</span>
+        </div>
+        <div class="field">
+          <label for="h-email">Email *</label>
+          <input id="h-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <span class="field-error">Please add a valid email address.</span>
+        </div>
+        <div class="consent">
+          <input id="h-consent" name="consent" type="checkbox" required>
+          <label for="h-consent">By submitting this form, you agree to receive marketing text messages, alerts, and notifications from Coastal Longevity Club. Message frequency may vary. Rates may be applied. You can opt out at any time by replying STOP.</label>
+        </div>
+        <p class="field-error form-error" role="alert" aria-live="polite"></p>
+      <button class="btn btn-navy btn-tall btn-block" type="submit">Book a Consultation <svg class="i s16" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+      </div>
+      <div class="form-success" role="status">
+        <span class="check-badge"><svg class="i s24" aria-hidden="true"><use href="#i-check"/></svg></span>
+        <h2>Thank you.</h2>
+        <p>Our concierge team will reach out within one business day to schedule your consultation.</p>
+      </div>
+    </form>
+    </div>
+    <div class="hero-gap hero-gap-mid" aria-hidden="true"></div>
+
+
+    <ol class="steps hero-shadow" data-intro aria-label="How it starts">
+      <li class="step"><svg class="i s24" aria-hidden="true"><use href="#i-message-circle-heart"/></svg>Tell us how you feel</li>
+      <li class="step-line" aria-hidden="true"></li>
+      <li class="step"><svg class="i s24" aria-hidden="true"><use href="#i-message-circle"/></svg>A personal consultation</li>
+      <li class="step-line" aria-hidden="true"></li>
+      <li class="step"><svg class="i s24" aria-hidden="true"><use href="#i-clipboard-list"/></svg>Get your personal plan</li>
+    </ol>
+  </div>
+</section>
+
+<!-- Tablet and phone: the hero form moves here so the hero fits one screen -->
+<div class="quick-book" aria-label="Book your consultation" role="region"></div>
+
+<!-- Concerns -->
+<section id="concerns" class="section concerns" aria-labelledby="concerns-title">
+  <div class="split-head" data-reveal>
+    <div class="concerns-head">
+      <h2 id="concerns-title" class="title"><span>What brings you to</span><span class="accent">Coastal Longevity Club?</span></h2>
+      <p class="lead">You may feel healthy, but not quite like yourself. Start with what you're noticing. Choose anything that sounds familiar.</p>
+    </div>
+    <p class="count" aria-live="polite"><svg class="i s18" aria-hidden="true"><use href="#i-circle-check"/></svg><span data-count>0 selected</span></p>
+  </div>
+
+  <div class="chips" role="group" aria-label="What you are noticing" data-reveal>
+    <div class="chip-row">
+      <button class="chip" type="button" aria-pressed="false"><svg class="i s20" aria-hidden="true"><use href="#i-battery-low"/></svg>Low energy &amp; fatigue<svg class="i s16 tick" aria-hidden="true"><use href="#i-check"/></svg></button>
+      <button class="chip" type="button" aria-pressed="false"><svg class="i s20" aria-hidden="true"><use href="#i-brain"/></svg>Brain fog, focus &amp; mood<svg class="i s16 tick" aria-hidden="true"><use href="#i-check"/></svg></button>
+      <button class="chip" type="button" aria-pressed="false"><svg class="i s20" aria-hidden="true"><use href="#i-scale"/></svg>Weight &amp; metabolic changes<svg class="i s16 tick" aria-hidden="true"><use href="#i-check"/></svg></button>
+      <button class="chip" type="button" aria-pressed="false"><svg class="i s20" aria-hidden="true"><use href="#i-activity"/></svg>Hormonal symptoms<svg class="i s16 tick" aria-hidden="true"><use href="#i-check"/></svg></button>
+    </div>
+    <div class="chip-row">
+      <button class="chip" type="button" aria-pressed="false"><svg class="i s20" aria-hidden="true"><use href="#i-dumbbell"/></svg>Strength &amp; recovery<svg class="i s16 tick" aria-hidden="true"><use href="#i-check"/></svg></button>
+      <button class="chip" type="button" aria-pressed="false"><svg class="i s20" aria-hidden="true"><use href="#i-flower-2"/></svg>Pelvic wellness<svg class="i s16 tick" aria-hidden="true"><use href="#i-check"/></svg></button>
+      <button class="chip" type="button" aria-pressed="false"><svg class="i s20" aria-hidden="true"><use href="#i-sparkles"/></svg>Skin &amp; appearance<svg class="i s16 tick" aria-hidden="true"><use href="#i-check"/></svg></button>
+      <button class="chip" type="button" aria-pressed="false"><svg class="i s20" aria-hidden="true"><use href="#i-sunrise"/></svg>Healthy aging<svg class="i s16 tick" aria-hidden="true"><use href="#i-check"/></svg></button>
+    </div>
+  </div>
+
+  <div class="concerns-close" data-reveal>
+    <p>You don't need to know which treatment you need. That's our job.</p>
+    <a class="btn btn-navy" href="#book" data-starting-point>Find Your Starting Point <svg class="i s16" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+  </div>
+</section>
+
+<!-- Approach -->
+<section id="approach" class="section approach" aria-labelledby="approach-title">
+  <div class="approach-top">
+    <div class="approach-text" data-reveal>
+      <p class="kicker">Then: a real conversation</p>
+      <h2 id="approach-title" class="title"><span>The best outcomes begin</span><span class="accent">long before the treatment starts.</span></h2>
+      <p class="approach-body">Your first visit is an in-depth conversation with Dr. Kiba. We look at how your health, function and appearance connect, so we can find what is driving how you feel, not just treat symptoms.</p>
+      <p class="belief">Every recommendation begins with the individual, not the treatment.</p>
+    </div>
+    <figure class="approach-photo" data-reveal>
+      <img src="images/dr-kiba-consult.webp" alt="Dr. Deanne Kiba in conversation with a patient" width="1536" height="1024" loading="lazy">
+    </figure>
+  </div>
+
+  <ol class="journey" data-reveal>
+    <li class="phase">
+      <div class="phase-mark"><span class="phase-icon"><svg class="i s22" aria-hidden="true"><use href="#i-clipboard-list"/></svg><span class="phase-fill" aria-hidden="true"><svg class="i s22" aria-hidden="true"><use href="#i-clipboard-list"/></svg></span></span><span class="phase-track"></span></div>
+      <h3>Evaluate</h3>
+      <p>We listen first: your history, goals and symptoms, with advanced testing where it is appropriate.</p>
+    </li>
+    <li class="phase">
+      <div class="phase-mark"><span class="phase-icon"><svg class="i s22" aria-hidden="true"><use href="#i-route"/></svg><span class="phase-fill" aria-hidden="true"><svg class="i s22" aria-hidden="true"><use href="#i-route"/></svg></span></span><span class="phase-track"></span></div>
+      <h3>Personalize</h3>
+      <p>Dr. Kiba builds a plan around you, combining wellness, hormone and aesthetic care only where it fits.</p>
+    </li>
+    <li class="phase">
+      <div class="phase-mark"><span class="phase-icon"><svg class="i s22" aria-hidden="true"><use href="#i-handshake"/></svg><span class="phase-fill" aria-hidden="true"><svg class="i s22" aria-hidden="true"><use href="#i-handshake"/></svg></span></span><span class="phase-track"></span></div>
+      <h3>Partner over time</h3>
+      <p>Because no two people age the same, your plan evolves with you through ongoing check-ins.</p>
+    </li>
+  </ol>
+
+  <div class="cta-row" data-reveal>
+    <a class="btn btn-navy" href="#book">Book a Consultation</a>
+  </div>
+</section>
+
+<!-- Pillars -->
+<section id="pillars" class="section pillars" aria-labelledby="pillars-title">
+  <div class="split-head" data-reveal>
+    <h2 id="pillars-title" class="title"><span>Three Pillars.</span><span class="accent">One Personalized Approach.</span></h2>
+    <a class="btn btn-line btn-tall" href="#book">Book a Consultation</a>
+  </div>
+
+  <div class="bento">
+    <article class="tile tile-main" data-reveal>
+      <img src="images/web/pillar-wellness.webp" alt="" width="1400" height="932" loading="lazy">
+      <p class="tagline">Energy • Performance • Longevity</p>
+      <h3>Wellness &amp; Vitality</h3>
+      <div class="treatments">
+        <ul>
+          <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Functional &amp; longevity medicine</li>
+          <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Advanced testing</li>
+          <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Medical weight management</li>
+          <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Peptide therapy</li>
+        </ul>
+        <ul>
+          <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Preventive care</li>
+          <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Metabolic health</li>
+          <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Strength &amp; recovery</li>
+        </ul>
+      </div>
+      <a class="arrow-link" href="#book" data-interest="Wellness &amp; Vitality"><span>Explore your options</span><svg class="i s16" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    </article>
+
+    <div class="bento-side">
+      <article class="tile" data-reveal>
+        <img src="images/web/pillar-hormone.webp" alt="" width="1100" height="733" loading="lazy">
+        <p class="tagline">Balance • Vitality • Well-Being</p>
+        <h3>Hormone Optimization</h3>
+        <div class="treatments">
+          <ul>
+            <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Hormone evaluation</li>
+            <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Bioidentical hormone therapy (BHRT)</li>
+            <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Perimenopause &amp; menopause care</li>
+          </ul>
+          <ul>
+            <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Testosterone optimization</li>
+            <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Sexual wellness</li>
+            <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Women's &amp; men's hormone health</li>
+          </ul>
+        </div>
+        <a class="arrow-link" href="#book" data-interest="Hormone Optimization"><span>Explore your options</span><svg class="i s16" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </article>
+
+      <article class="tile" data-reveal>
+        <img src="images/web/pillar-aesthetics.webp" alt="" width="640" height="852" loading="lazy">
+        <p class="tagline">Natural Results • Confidence • Longevity</p>
+        <h3>Regenerative Aesthetics</h3>
+        <div class="treatments">
+          <ul>
+            <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Injectables</li>
+            <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Facial rejuvenation</li>
+            <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>PRF &amp; EZ Gel</li>
+            <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Morpheus8</li>
+          </ul>
+          <ul>
+            <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Lumecca IPL</li>
+            <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Emface</li>
+            <li><svg class="i s14" aria-hidden="true"><use href="#i-check"/></svg>Laser hair removal</li>
+          </ul>
+        </div>
+        <a class="arrow-link" href="#book" data-interest="Regenerative Aesthetics"><span>Explore your options</span><svg class="i s16" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- What sets us apart -->
+<section id="apart" class="section apart" aria-labelledby="apart-title">
+  <div class="apart-head" data-reveal>
+    <p class="apart-kicker">Aging Proactively.</p>
+    <h2 id="apart-title" class="title"><span>Decades of Experience. Advanced Expertise.</span><span class="accent">One comprehensive approach.</span></h2>
+    <p class="apart-body">What sets us apart is not the number of years we have practiced or the technology we own. It is the clinical judgment and comprehensive thinking behind how every treatment is selected, combined and individualized.</p>
+  </div>
+  <ul class="apart-cols" data-reveal>
+    <li><svg class="i s34" aria-hidden="true"><use href="#i-shield-check"/></svg><h3>Evidence</h3><p>Care that's guided by medicine, not trends.</p></li>
+    <li><svg class="i s34" aria-hidden="true"><use href="#i-award"/></svg><h3>Experience</h3><p>Over 20 years in medicine and advanced aesthetics since 2008.</p></li>
+    <li><svg class="i s34" aria-hidden="true"><use href="#i-user-round-check"/></svg><h3>Personalized</h3><p>Built around your goals, your history and how you want to feel.</p></li>
+  </ul>
+  <a class="btn btn-navy btn-tall apart-cta" href="#book" data-reveal>Book a Consultation</a>
+</section>
+
+<!-- Membership -->
+<section id="membership" class="section membership" aria-labelledby="membership-title">
+  <div class="center-head" data-reveal>
+    <img class="mark" src="images/web/clc-logo-gold.webp" alt="" width="360" height="282" loading="lazy">
+    <h2 id="membership-title" class="title"><span>Your Longevity.</span><span class="accent">Your Way.</span></h2>
+    <p class="lead">Membership is how we stay with you over years, not visits. Choose the level of care that fits where you are today.</p>
+  </div>
+
+  <div class="plans">
+    <article class="plan plan-ascend" data-reveal>
+      <p class="plan-tag">Founding Membership</p>
+      <h3>Coastal Ascend Membership</h3>
+      <p class="price"><strong>$149</strong><span>per month</span></p>
+      <p class="plan-desc">Your monthly foundation for feeling and looking your best.</p>
+      <div class="plan-rule"></div>
+      <ul class="benefits">
+        <li><svg class="i s20" aria-hidden="true"><use href="#i-check"/></svg>$100 monthly Coastal Credits</li>
+        <li><svg class="i s20" aria-hidden="true"><use href="#i-check"/></svg>Complimentary monthly wellness experience</li>
+        <li><svg class="i s20" aria-hidden="true"><use href="#i-check"/></svg>Preferred member pricing</li>
+        <li><svg class="i s20" aria-hidden="true"><use href="#i-check"/></svg>Priority scheduling and membership privileges</li>
+      </ul>
+      <a class="btn btn-navy" href="#book" data-interest="Coastal Ascend Membership">Explore Membership</a>
+    </article>
+
+    <article class="plan plan-vitality" data-reveal>
+      <p class="plan-tag">Comprehensive longevity care</p>
+      <h3>Coastal Vitality</h3>
+      <p class="price"><strong>$199</strong><span>per month</span></p>
+      <p class="plan-desc">Physician-guided functional and longevity medicine, ongoing.</p>
+      <div class="plan-rule"></div>
+      <ul class="benefits">
+        <li><svg class="i s20" aria-hidden="true"><use href="#i-check"/></svg>Comprehensive functional medicine and longevity care</li>
+        <li><svg class="i s20" aria-hidden="true"><use href="#i-check"/></svg>Personalized medical guidance</li>
+        <li><svg class="i s20" aria-hidden="true"><use href="#i-check"/></svg>Eligible routine lab reviews</li>
+        <li><svg class="i s20" aria-hidden="true"><use href="#i-check"/></svg>Ongoing support and treatment optimization</li>
+        <li><svg class="i s20" aria-hidden="true"><use href="#i-check"/></svg>Annual virtual follow-up</li>
+        <li><svg class="i s20" aria-hidden="true"><use href="#i-check"/></svg>Preferred pricing on eligible services</li>
+      </ul>
+      <a class="btn" href="#book" data-interest="Coastal Vitality Membership">Explore Membership</a>
+    </article>
+  </div>
+
+  <p class="fine-print" data-reveal>Final membership terms, exclusions and policies are shared at your consultation.</p>
+</section>
+
+<!-- Team -->
+<section id="team" class="section team" aria-labelledby="team-title">
+  <div class="center-head" data-reveal>
+    <h2 id="team-title" class="title"><span>Meet the team behind</span><span class="accent">Coastal Longevity Club</span></h2>
+    <p class="lead">Physician-led by Dr. Kiba, with longevity expertise and strategic guidance from Rakesh Nanda.</p>
+  </div>
+
+  <div class="profiles">
+    <article class="profile" data-reveal>
+      <img src="images/web/dr-kiba.webp" alt="Portrait of Dr. Deanne Kiba" width="432" height="540" loading="lazy">
+      <div class="profile-copy">
+        <h3>Dr. Deanne Kiba</h3>
+        <p class="role">DO, FAARFM · Founder &amp; Longevity Physician</p>
+        <p class="bio">Practicing a holistic, whole-person approach since 2005 and advanced aesthetics since 2008. A4M fellowship trained with additional board certification. Dr. Kiba leads every evaluation and personalized plan.</p>
+        <p class="quote">Care should never be one-size-fits-all.</p>
+      </div>
+    </article>
+    <article class="profile" data-reveal>
+      <img src="images/headshot-dr-rakesh-nanda-office-close-v1.jpg" alt="Portrait of Rakesh Nanda" width="1024" height="1280" loading="lazy">
+      <div class="profile-copy">
+        <h3>Rakesh Nanda</h3>
+        <p class="role">Collaborating Longevity Expert &amp; Strategic Business Advisor</p>
+        <p class="bio">Contributes longevity expertise, advanced aesthetic technology experience and strategic guidance that shape how the club grows. Rakesh Nanda serves in an advisory role and does not see patients or provide treatment at the club.</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="team-foot" data-reveal>
+    <a class="btn btn-navy" href="#book">Book a Consultation</a>
+    <p>All patient care at Coastal Longevity Club is provided by Dr. Kiba.</p>
+  </div>
+</section>
+
+<!-- Booking -->
+<section id="book" class="section booking" aria-labelledby="book-title">
+  <div class="booking-info" data-reveal>
+    <h2 id="book-title" class="title"><span>Let's begin your</span><span class="accent">longevity journey.</span></h2>
+    <p class="booking-lead">Request a consultation, ask about Founding Memberships, or simply explore your options. Our concierge team will reach out within one business day.</p>
+    <ul class="contacts">
+      <li class="contact-row"><svg class="i s20" aria-hidden="true"><use href="#i-map-pin"/></svg><div><strong>Visit</strong><address>4054 Park Street North<br>St. Petersburg, FL 33709 · Serving Florida &amp; Michigan</address></div></li>
+      <li class="contact-row"><svg class="i s20" aria-hidden="true"><use href="#i-mail"/></svg><div><strong>Email</strong><a href="mailto:concierge@coastallongevityclub.com">concierge@coastallongevityclub.com</a></div></li>
+      <li class="contact-row"><svg class="i s20" aria-hidden="true"><use href="#i-instagram"/></svg><div><strong>Instagram</strong><a href="https://www.instagram.com/coastallongevityclub/" target="_blank" rel="noopener">@coastallongevityclub</a></div></li>
+    </ul>
+  </div>
+
+  <form class="form-card book-form" data-reveal data-lead-form>
+    <div class="form-body">
+      <h2>Request a consultation</h2>
+      <div class="field-row">
+        <div class="field">
+          <label for="b-first">First name *</label>
+          <input id="b-first" name="first_name" autocomplete="given-name" placeholder="First name" required>
+          <span class="field-error">Please add your first name.</span>
+        </div>
+        <div class="field">
+          <label for="b-last">Last name *</label>
+          <input id="b-last" name="last_name" autocomplete="family-name" placeholder="Last name" required>
+          <span class="field-error">Please add your last name.</span>
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="b-phone">Phone *</label>
+          <input id="b-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(555) 555-5555" required minlength="10">
+          <span class="field-error">Please add a phone number we can reach.</span>
+        </div>
+        <div class="field">
+          <label for="b-email">Email *</label>
+          <input id="b-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <span class="field-error">Please add a valid email address.</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="b-goals">What would you like to improve?</label>
+        <textarea id="b-goals" name="message" placeholder="Energy, sleep, weight, hormones, skin or anything else on your mind"></textarea>
+      </div>
+      <div class="consent">
+        <input id="b-consent" name="consent" type="checkbox" required>
+        <label for="b-consent">By submitting this form, you agree to receive marketing text messages, alerts, and notifications from Coastal Longevity Club. Message frequency may vary. Rates may be applied. You can opt out at any time by replying STOP.</label>
+      </div>
+      <p class="field-error form-error" role="alert" aria-live="polite"></p>
+      <button class="btn btn-navy btn-tall btn-block" type="submit">Request My Consultation <svg class="i s16" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+      <p class="privacy"><svg class="i s14" aria-hidden="true"><use href="#i-lock"/></svg>Your information stays private and is only used to contact you about your care.</p>
+    </div>
+    <div class="form-success" role="status">
+      <span class="check-badge"><svg class="i s24" aria-hidden="true"><use href="#i-check"/></svg></span>
+      <h2>Thank you.</h2>
+      <p>Your request is in. Our concierge team will reach out within one business day to schedule your consultation.</p>
+    </div>
+  </form>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-top" data-reveal>
+    <div class="footer-brand">
+      <img src="images/web/clc-logo-gold.webp" alt="Coastal Longevity Club" width="360" height="282" loading="lazy">
+      <p>Age Better. Feel Better. Live Better.</p>
+    </div>
+    <div class="footer-cols">
+      <nav class="footer-col" aria-labelledby="f-explore">
+        <h2 id="f-explore">Explore</h2>
+        <a href="#concerns">Your Concerns</a>
+        <a href="#approach">Our Approach</a>
+        <a href="#pillars">Three Pillars</a>
+        <a href="#membership">Membership</a>
+        <a href="#team">Our Team</a>
+      </nav>
+      <div class="footer-col">
+        <h2>Visit</h2>
+        <span>4054 Park Street North</span>
+        <span>St. Petersburg, FL 33709</span>
+        <span>Serving Florida &amp; Michigan</span>
+      </div>
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <a href="mailto:concierge@coastallongevityclub.com">concierge@coastallongevityclub.com</a>
+        <a href="https://www.instagram.com/coastallongevityclub/" target="_blank" rel="noopener">@coastallongevityclub</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-cta" data-reveal>
+    <p>Ready when you are. Start with a conversation.</p>
+    <a class="btn btn-gold" href="#book">Book a Consultation</a>
+  </div>
+  <div class="legal">
+    <p>© 2026 Revitalize &amp; Optimize PLLC, DBA Coastal Longevity Club</p>
+    <p>Individual results vary. Treatment plans are determined after consultation.</p>
+  </div>
+</footer>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+<script>
+(() => {
+  const root = document.documentElement;
+
+  /* Tablet and phone: the hero form sits under the hero so the hero fits one screen */
+  const pageEl = document.querySelector(".page");
+  const heroForm = document.querySelector(".hero-form");
+  const heroRow = document.querySelector(".hero-row");
+  const quickBook = document.querySelector(".quick-book");
+  const placeHeroForm = () => {
+    const target = pageEl.clientWidth < 1200 ? quickBook : heroRow;
+    if (heroForm.parentElement !== target) {
+      target.appendChild(heroForm);
+      if (window.ScrollTrigger) ScrollTrigger.refresh();
+    }
+  };
+  placeHeroForm();
+  new ResizeObserver(placeHeroForm).observe(pageEl);
+
+  /* Touch screens: hover effects play on tap */
+  const touchUI = matchMedia("(hover: none), (pointer: coarse)");
+  const tapTargets = ".btn, .pill, .chip, .nav a, .header-phone, .footer-col a, .contact-row a, .arrow-link, .apart-cols li, .plan";
+  const tiles = [...document.querySelectorAll(".tile")];
+  const footerLogo = document.querySelector(".footer-brand img");
+  const flash = (el) => {
+    el.classList.add("is-tapped");
+    clearTimeout(el.tapTimer);
+    el.tapTimer = setTimeout(() => el.classList.remove("is-tapped"), 650);
+  };
+  tiles.forEach((tile) => {
+    const link = tile.querySelector(".arrow-link");
+    link.addEventListener("click", (event) => {
+      if (!touchUI.matches || event.detail === 0 || tile.classList.contains("is-active")) return;
+      const r = link.getBoundingClientRect();
+      const onLink = event.clientX >= r.left - 12 && event.clientX <= r.right + 12 && event.clientY >= r.top - 12 && event.clientY <= r.bottom + 12;
+      if (onLink) return;
+      /* First tap on the card: show its hover look, don't navigate yet */
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      tiles.forEach((t) => t.classList.toggle("is-active", t === tile));
+    });
+  });
+  document.addEventListener("click", (event) => {
+    if (!touchUI.matches) return;
+    const el = event.target.closest(tapTargets);
+    if (el && !(el.closest(".tile") && !el.closest(".tile").classList.contains("is-active"))) flash(el);
+    if (!event.target.closest(".tile")) tiles.forEach((t) => t.classList.remove("is-active"));
+    if (footerLogo) footerLogo.classList.toggle("is-active", event.target === footerLogo && !footerLogo.classList.contains("is-active"));
+  }, true);
+
+  /* Concern chips */
+  const chips = [...document.querySelectorAll(".chip")];
+  const countEl = document.querySelector("[data-count]");
+  const selected = () => chips.filter((c) => c.getAttribute("aria-pressed") === "true");
+  const updateCount = () => { countEl.textContent = `${selected().length} selected`; };
+  chips.forEach((chip) => chip.addEventListener("click", () => {
+    chip.setAttribute("aria-pressed", chip.getAttribute("aria-pressed") === "true" ? "false" : "true");
+    updateCount();
+  }));
+
+  /* Carry choices into the booking form */
+  const goals = document.getElementById("b-goals");
+  let autoText = "";
+  const prefill = (text) => {
+    if (goals.value.trim() === "" || goals.value === autoText) {
+      goals.value = text;
+      autoText = text;
+    }
+  };
+  document.querySelector("[data-starting-point]").addEventListener("click", () => {
+    const names = selected().map((c) => c.textContent.trim());
+    if (names.length) prefill(`I'm noticing: ${names.join(", ")}.`);
+  });
+  document.querySelectorAll("[data-interest]").forEach((link) => link.addEventListener("click", () => {
+    prefill(`I'd like to learn more about ${link.dataset.interest}.`);
+  }));
+
+  /* Lead forms: validate, post to the AEVA contacts API, inline thank-you state */
+  const LEAD_ENDPOINT = "https://api.aevadigital.com/api/v1/contacts/add_contact_from_form/";
+  const LEAD_ORG = "eca0bb03-b0a9-408f-ad90-2a6de672de97";
+  const LEAD_FORM_ID = "677";
+  const TRACKING = { gclid: "google", wbraid: "google", gbraid: "google", fbclid: "meta", ttclid: "tiktok" };
+
+  document.querySelectorAll("[data-lead-form]").forEach((form) => {
+    const submitBtn = form.querySelector('[type="submit"]');
+    const errEl = form.querySelector(".form-error");
+    const value = (name) => form.elements[name]?.value.trim() || "";
+    const showError = (msg) => { errEl.textContent = msg; };
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (submitBtn.disabled) return;
+      showError("");
+
+      const email = value("email");
+      if (!/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(email)) {
+        showError("Please enter a valid email address.");
+        return;
+      }
+
+      /* Accept formatted input like (555) 555-5555 or +1 555 555 5555 */
+      let phone = value("phone").replace(/\D/g, "");
+      if (phone.length === 11 && phone.startsWith("1")) phone = phone.slice(1);
+      if (!/^[0-9]{10}$/.test(phone)) {
+        showError("Please enter a 10-digit US phone number.");
+        return;
+      }
+
+      submitBtn.disabled = true;
+
+      const fd = new FormData();
+      fd.append("first_name", value("first_name"));
+      fd.append("last_name", value("last_name"));
+      fd.append("phone", `+1${phone}`);
+      fd.append("email", email);
+      fd.append("checkbox", form.elements.consent?.checked ? "on" : "");
+      fd.append("organization", LEAD_ORG);
+      fd.append("form", LEAD_FORM_ID);
+      fd.append("message", value("message")); /* hero form has no message field, sends "" */
+      fd.append("form_location", window.location.href);
+
+      const urlParams = new URLSearchParams(window.location.search);
+      let trackingParam = "";
+      let adSource = "other";
+      for (const [param, source] of Object.entries(TRACKING)) {
+        const val = urlParams.get(param);
+        if (val) { trackingParam = val; adSource = source; break; }
+      }
+      fd.append("tracking_param", trackingParam);
+      fd.append("ad_source", adSource);
+
+      try {
+        const res = await fetch(LEAD_ENDPOINT, { method: "POST", body: fd });
+        if (!res.ok) {
+          const txt = await res.text().catch(() => res.statusText);
+          throw new Error(txt || "Server error");
+        }
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: "form-success" });
+        form.classList.add("is-sent");
+        if (window.ScrollTrigger) ScrollTrigger.refresh();
+      } catch (err) {
+        console.error(err);
+        showError("Submission failed. Please try again.");
+        submitBtn.disabled = false;
+      }
+    });
+  });
+
+  /* Close the mobile menu after picking a link */
+  const mobileNav = document.getElementById("mobile-nav");
+  mobileNav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => mobileNav.hidePopover()));
+
+
+  /* Motion */
+  if (!window.gsap || !window.ScrollTrigger) { root.classList.remove("js"); return; }
+  gsap.registerPlugin(ScrollTrigger);
+
+  const header = document.querySelector(".site-header");
+  ScrollTrigger.create({ start: 12, end: "max", toggleClass: { targets: header, className: "is-scrolled" } });
+
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const ease = "power3.out";
+
+    /* Hero intro */
+    const intro = gsap.timeline({ defaults: { ease, duration: 0.9 } });
+    intro
+      .from(".hero-media img", { scale: 1.08, duration: 2.2, ease: "power2.out" }, 0)
+      .from(".hero [data-intro].eyebrow", { y: 16, autoAlpha: 0 }, 0.15)
+      .from(".hero h1 [data-intro]", { y: 36, autoAlpha: 0, stagger: 0.12 }, 0.25)
+      .from(".hero .lead[data-intro]", { y: 20, autoAlpha: 0 }, 0.6)
+      .from(".hero-buttons[data-intro]", { y: 20, autoAlpha: 0 }, 0.72)
+      .from(".hero-form[data-intro]", { y: 28, autoAlpha: 0, duration: 1 }, 0.45)
+      .from(".steps[data-intro]", { autoAlpha: 0, duration: 0.8 }, 1)
+      .from(".steps .step", { x: -12, stagger: 0.12, duration: 0.8 }, 1);
+
+    /* Gentle hero parallax */
+    gsap.to(".hero-media img", {
+      yPercent: 8,
+      ease: "none",
+      scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true },
+    });
+
+    /* Scroll reveals */
+    ScrollTrigger.batch("[data-reveal]", {
+      start: "top 88%",
+      once: true,
+      onEnter: (els) => gsap.from(els, { y: 32, autoAlpha: 0, duration: 0.9, ease, stagger: 0.1, overwrite: true }),
+    });
+
+    /* Journey: each step lights up in turn as you scroll through it */
+    const phases = gsap.utils.toArray(".phase");
+    const journey = gsap.timeline({
+      defaults: { ease: "none" },
+      scrollTrigger: { trigger: ".journey", start: "top 80%", end: "bottom 35%", scrub: 0.6 },
+    });
+    phases.forEach((phase, i) => {
+      const copy = phase.querySelectorAll("h3, p");
+      journey
+        .fromTo(phase.querySelector(".phase-fill"), { scale: 0 }, { scale: 1, duration: 0.6, ease: "back.out(1.6)" })
+        .fromTo(copy, { opacity: 0.3, y: 10 }, { opacity: 1, y: 0, duration: 0.6 }, "<");
+      if (i < phases.length - 1) {
+        journey.fromTo(phase.querySelector(".phase-track"), { scaleX: 0 }, { scaleX: 1, duration: 1 });
+      }
+    });
+
+    /* Arch photo settles as it scrolls */
+    gsap.fromTo(".approach-photo img", { scale: 1.12 }, {
+      scale: 1,
+      ease: "none",
+      scrollTrigger: { trigger: ".approach-photo", start: "top bottom", end: "bottom center", scrub: true },
+    });
+
+    return () => root.classList.remove("js");
+  });
+
+  mm.add("(prefers-reduced-motion: reduce)", () => { root.classList.remove("js"); });
+
+  window.addEventListener("load", () => ScrollTrigger.refresh());
+})();
+</script>
+</body>
+</html>
